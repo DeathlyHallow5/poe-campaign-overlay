@@ -1,0 +1,12153 @@
+{
+ "sections": [
+  {
+   "title": "Act 1",
+   "act": 1,
+   "start": 0
+  },
+  {
+   "title": "Act 2",
+   "act": 2,
+   "start": 43
+  },
+  {
+   "title": "Act 3",
+   "act": 3,
+   "start": 148
+  },
+  {
+   "title": "Act 4",
+   "act": 4,
+   "start": 219
+  },
+  {
+   "title": "Act 5",
+   "act": 5,
+   "start": 270
+  },
+  {
+   "title": "Act 6",
+   "act": 6,
+   "start": 304
+  },
+  {
+   "title": "Act 7",
+   "act": 7,
+   "start": 350
+  },
+  {
+   "title": "Act 8",
+   "act": 8,
+   "start": 405
+  },
+  {
+   "title": "Act 9",
+   "act": 9,
+   "start": 452
+  },
+  {
+   "title": "Act 10",
+   "act": 10,
+   "start": 498
+  }
+ ],
+ "steps": [
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Hillock"
+    }
+   ],
+   "tips": [],
+   "i": 0
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "Lioneye's Watch",
+     "id": "1_1_town"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_town",
+   "i": 1
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Enemy at the Gate"
+    }
+   ],
+   "tips": [],
+   "i": 2
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Coast",
+     "id": "1_1_2"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_2",
+   "i": 3
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 4
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Mud Flats",
+     "id": "1_1_3"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_3",
+   "i": 5
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find 3x",
+     "ru": "Найди 3x"
+    },
+    {
+     "t": "quest_text",
+     "v": "Glyph"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Little streams connect the 3 Rhoa nests",
+      "ru": "Ручейки соединяют 3 гнезда Ро"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Usually form a triangle, but will rarely form a line",
+      "ru": "Обычно треугольником, изредка в линию"
+     }
+    ]
+   ],
+   "i": 6
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Submerged Passage",
+     "id": "1_1_4_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_4_1",
+   "i": 7
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Coast",
+     "id": "1_1_2"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_2",
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 8
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Tidal Island",
+     "id": "1_1_2a"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_2a",
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 9
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Hailrake"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Medicine Chest"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "←"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "If you find a ledge, turn around and go ",
+      "ru": "Если упёрся в обрыв — разворачивайся и иди "
+     },
+     {
+      "t": "dir",
+      "v": "→"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Recommended Level: 4",
+      "ru": "Рекомендуемый уровень: 4"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 10
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Lioneye's Watch"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_town",
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 11
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Breaking Some Eggs"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 12
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Mercy Mission"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 13
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ Lioneye's Watch",
+     "id": "1_1_town"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_town",
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": false
+    }
+   ],
+   "i": 14
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Breaking Some Eggs"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": false
+    }
+   ],
+   "i": 15
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Submerged Passage",
+     "id": "1_1_4_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_4_1",
+   "i": 16
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Flooded Depths",
+     "id": "1_1_4_0"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go right of the bridge",
+      "ru": "Иди справа от моста"
+     }
+    ]
+   ],
+   "target": "1_1_4_0",
+   "i": 17
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "The Dweller of the Deep"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Search opposite the entrance",
+      "ru": "Ищи напротив входа"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Look for the large empty room",
+      "ru": "Ищи большую пустую комнату"
+     }
+    ]
+   ],
+   "i": 18
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Take the ",
+     "ru": "Используй "
+    },
+    {
+     "t": "generic",
+     "v": "Boat"
+    },
+    {
+     "t": "text",
+     "v": " ➞ ",
+     "ru": " ➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Submerged Passage",
+     "id": "1_1_4_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_4_1",
+   "i": 19
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Ledge",
+     "id": "1_1_5"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_5",
+   "i": 20
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Climb",
+     "id": "1_1_6"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_6",
+   "i": 21
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Lower Prison",
+     "id": "1_1_7_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_7_1",
+   "i": 22
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ Lioneye's Watch",
+     "id": "1_1_town"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_town",
+   "i": 23
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Dweller of the Deep"
+    }
+   ],
+   "tips": [],
+   "i": 24
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Caged Brute"
+    }
+   ],
+   "tips": [],
+   "i": 25
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Lower Prison",
+     "id": "1_1_7_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_7_1",
+   "i": 26
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Complete ",
+     "ru": "Пройди "
+    },
+    {
+     "t": "trial",
+     "v": "Испытание Восхождения (Trial)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Usually ",
+      "ru": "Обычно "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 27
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Upper Prison",
+     "id": "1_1_7_2"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_7_2",
+   "i": 28
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find ",
+     "ru": "Найди "
+    },
+    {
+     "t": "generic",
+     "v": "Chemist's Strongbox"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Look for map icon, access with nearby switch",
+      "ru": "Ищи значок на карте, открывается рычагом рядом"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "High chance for ",
+      "ru": "Высокий шанс на "
+     },
+     {
+      "t": "generic",
+      "v": "Quicksilver Flask"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Vendor ",
+      "ru": "Продай торговцу "
+     },
+     {
+      "t": "generic",
+      "v": "Quicksilver Flask"
+     },
+     {
+      "t": "text",
+      "v": " + ",
+      "ru": " + "
+     },
+     {
+      "t": "generic",
+      "v": "Orb of Augmentation"
+     },
+     {
+      "t": "text",
+      "v": " + Normal ",
+      "ru": " + обычные "
+     },
+     {
+      "t": "generic",
+      "v": "Boots"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Vendor ",
+      "ru": "Продай торговцу "
+     },
+     {
+      "t": "generic",
+      "v": "Quicksilver Flask"
+     },
+     {
+      "t": "text",
+      "v": " + ",
+      "ru": " + "
+     },
+     {
+      "t": "generic",
+      "v": "Orb of Augmentation"
+     },
+     {
+      "t": "text",
+      "v": " + Movement Speed ",
+      "ru": " + со скоростью передвижения "
+     },
+     {
+      "t": "generic",
+      "v": "Boots"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 29
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "The Warden's Quarters"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Brutus, Lord Incarcerator"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Recommended Level: 8",
+      "ru": "Рекомендуемый уровень: 8"
+     }
+    ]
+   ],
+   "i": 30
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Lioneye's Watch"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_town",
+   "i": 31
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Caged Brute"
+    }
+   ],
+   "tips": [],
+   "i": 32
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ Prisoner's Gate",
+     "id": "1_1_8"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_8",
+   "i": 33
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Ship Graveyard",
+     "id": "1_1_9"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go down the ledge next to the road",
+      "ru": "Спустись с уступа рядом с дорогой"
+     }
+    ]
+   ],
+   "target": "1_1_9",
+   "i": 34
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Kill ",
+     "ru": "Убей "
+    },
+    {
+     "t": "kill",
+     "v": "Captain Fairgraves"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Allflame"
+    }
+   ],
+   "tips": [],
+   "i": 35
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Cavern of Wrath",
+     "id": "1_1_11_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_11_1",
+   "i": 36
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ Lioneye's Watch",
+     "id": "1_1_town"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_town",
+   "i": 37
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Marooned Mariner"
+    }
+   ],
+   "tips": [],
+   "i": 38
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Siren's Cadence"
+    }
+   ],
+   "tips": [],
+   "i": 39
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Cavern of Wrath",
+     "id": "1_1_11_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_11_1",
+   "i": 40
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Cavern of Anger",
+     "id": "1_1_11_2"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the water",
+      "ru": "Иди вдоль воды"
+     }
+    ]
+   ],
+   "target": "1_1_11_2",
+   "i": 41
+  },
+  {
+   "act": 1,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Merveil's Lair"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Merveil, the Siren"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the water",
+      "ru": "Иди вдоль воды"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Recommended Level: 12",
+      "ru": "Рекомендуемый уровень: 12"
+     }
+    ]
+   ],
+   "i": 42
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Southern Forest",
+     "id": "1_2_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_1",
+   "i": 43
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Forest Encampment",
+     "id": "1_2_town"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_town",
+   "i": 44
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Old Fields",
+     "id": "1_2_2"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ]
+   ],
+   "target": "1_2_2",
+   "i": 45
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find ",
+     "ru": "Найди "
+    },
+    {
+     "t": "area",
+     "v": "The Den",
+     "id": "1_2_2a"
+    },
+    {
+     "t": "text",
+     "v": ", place ",
+     "ru": ", поставь "
+    },
+    {
+     "t": "portal",
+     "v": "Портал: поставь"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 46
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Crossroads",
+     "id": "1_2_3"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road",
+      "ru": "Иди вдоль дороги"
+     }
+    ]
+   ],
+   "target": "1_2_3",
+   "i": 47
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Forest Encampment",
+     "id": "1_2_town"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road",
+      "ru": "Иди вдоль дороги"
+     }
+    ]
+   ],
+   "target": "1_2_town",
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 48
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Take ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "portal",
+     "v": "Портал: используй"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 49
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Den",
+     "id": "1_2_2a"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_2a",
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 50
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "The Great White Beast"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 51
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Forest Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_town",
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 52
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Great White Beast"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 53
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Crossroads",
+     "id": "1_2_3"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_3",
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 54
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": false
+    }
+   ],
+   "i": 55
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Chamber of Sins Level 1",
+     "id": "1_2_6_1"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↖"
+     }
+    ]
+   ],
+   "target": "1_2_6_1",
+   "i": 56
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Chamber of Sins Level 2",
+     "id": "1_2_6_2"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go in same direction as ",
+      "ru": "Иди в ту же сторону, что и "
+     },
+     {
+      "t": "waypoint",
+      "v": "Waypoint"
+     }
+    ]
+   ],
+   "target": "1_2_6_2",
+   "i": 57
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Complete ",
+     "ru": "Пройди "
+    },
+    {
+     "t": "trial",
+     "v": "Испытание Восхождения (Trial)"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 58
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Kill ",
+     "ru": "Убей "
+    },
+    {
+     "t": "kill",
+     "v": "Fidelitas, the Mourning"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Baleful Gem"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Look for the long hallway",
+      "ru": "Ищи длинный коридор"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Recommended Level: 14-15",
+      "ru": "Рекомендуемый уровень: 14-15"
+     }
+    ]
+   ],
+   "i": 59
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Forest Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_town",
+   "i": 60
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Intruders in Black"
+    }
+   ],
+   "tips": [],
+   "i": 61
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Crossroads",
+     "id": "1_2_3"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_3",
+   "i": 62
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Fellshrine Ruins",
+     "id": "1_2_15"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↘"
+     }
+    ]
+   ],
+   "target": "1_2_15",
+   "i": 63
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Crypt Level 1",
+     "id": "1_2_5_1"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road",
+      "ru": "Иди вдоль дороги"
+     }
+    ]
+   ],
+   "target": "1_2_5_1",
+   "i": 64
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Complete ",
+     "ru": "Пройди "
+    },
+    {
+     "t": "trial",
+     "v": "Испытание Восхождения (Trial)"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 65
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Crypt Level 2",
+     "id": "1_2_5_2"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_5_2",
+   "i": 66
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find ",
+     "ru": "Найди "
+    },
+    {
+     "t": "quest_text",
+     "v": "Altar"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Golden Hand"
+    }
+   ],
+   "tips": [],
+   "i": 67
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Forest Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_town",
+   "i": 68
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Through Sacred Ground"
+    }
+   ],
+   "tips": [],
+   "i": 69
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Riverways",
+     "id": "1_2_7"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↙"
+     }
+    ]
+   ],
+   "target": "1_2_7",
+   "i": 70
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road",
+      "ru": "Иди вдоль дороги"
+     }
+    ]
+   ],
+   "i": 71
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Western Forest",
+     "id": "1_2_9"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road",
+      "ru": "Иди вдоль дороги"
+     }
+    ]
+   ],
+   "target": "1_2_9",
+   "i": 72
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road",
+      "ru": "Иди вдоль дороги"
+     }
+    ]
+   ],
+   "i": 73
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Weaver's Chambers",
+     "id": "1_2_10"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Search the side of road opposite ",
+      "ru": "Ищи на стороне дороги напротив "
+     },
+     {
+      "t": "waypoint",
+      "v": "Waypoint"
+     }
+    ]
+   ],
+   "target": "1_2_10",
+   "i": 74
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "The Weaver's Nest"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "The Weaver"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Maligaro's Spike"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Try go ",
+      "ru": "Попробуй идти "
+     },
+     {
+      "t": "dir",
+      "v": "←"
+     },
+     {
+      "t": "text",
+      "v": ", if it's blocked go ",
+      "ru": ", если закрыто — иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Recommended Level: 16",
+      "ru": "Рекомендуемый уровень: 16"
+     }
+    ]
+   ],
+   "i": 75
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Forest Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_town",
+   "i": 76
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Sharp and Cruel"
+    }
+   ],
+   "tips": [],
+   "i": 77
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Crossroads",
+     "id": "1_2_3"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_3",
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 78
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Broken Bridge",
+     "id": "1_2_4"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ]
+   ],
+   "target": "1_2_4",
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 79
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Kill ",
+     "ru": "Убей "
+    },
+    {
+     "t": "kill",
+     "v": "Kraityn, Scarbearer"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Kraityn's Amulet"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road",
+      "ru": "Иди вдоль дороги"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 80
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Forest Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_town",
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 81
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Riverways",
+     "id": "1_2_7"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_7",
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 82
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Wetlands",
+     "id": "1_2_12"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Look for 2 pillars near ",
+      "ru": "Ищи 2 колонны рядом с "
+     },
+     {
+      "t": "waypoint",
+      "v": "Waypoint"
+     },
+     {
+      "t": "text",
+      "v": ", follow the trail",
+      "ru": ", иди по следу"
+     }
+    ]
+   ],
+   "target": "1_2_12",
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 83
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Oak, Skullbreaker"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Oak's Amulet"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 84
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Western Forest",
+     "id": "1_2_9"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Search opposite direction of the encampment entrance",
+      "ru": "Ищи в стороне, противоположной входу в лагерь"
+     }
+    ]
+   ],
+   "target": "1_2_9",
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 85
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Kill ",
+     "ru": "Убей "
+    },
+    {
+     "t": "kill",
+     "v": "Alira Darktongue"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Alira's Amulet"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↓"
+     },
+     {
+      "t": "text",
+      "v": " look for the torch touching the road",
+      "ru": " ищи факел у самой дороги"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Follow the trail in the direction of the torch",
+      "ru": "Иди по следу в сторону факела"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 86
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Kill ",
+     "ru": "Убей "
+    },
+    {
+     "t": "kill",
+     "v": "Captain Arteri"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road ",
+      "ru": "Иди вдоль дороги "
+     },
+     {
+      "t": "dir",
+      "v": "↙"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 87
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Take ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Thaumetic Emblem"
+    },
+    {
+     "t": "text",
+     "v": ", activate ",
+     "ru": ", активируй "
+    },
+    {
+     "t": "quest_text",
+     "v": "Thaumetic Seal"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 88
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Forest Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_town",
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 89
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Deal with the Bandits"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "The Apex"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 90
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ Lioneye's Watch",
+     "id": "1_1_town"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_town",
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 91
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Way Forward"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 92
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Wetlands",
+     "id": "1_2_12"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_12",
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 93
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Poison the ",
+     "ru": "Отрави "
+    },
+    {
+     "t": "quest_text",
+     "v": "Tree Roots"
+    },
+    {
+     "t": "text",
+     "v": " ➞ ",
+     "ru": " ➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Vaal Ruins",
+     "id": "1_2_11"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_11",
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 94
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Crossroads",
+     "id": "1_2_3"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_3",
+   "when": [
+    {
+     "flag": "BANDIT_ALIRA",
+     "is": true
+    }
+   ],
+   "i": 95
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Broken Bridge",
+     "id": "1_2_4"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ]
+   ],
+   "target": "1_2_4",
+   "when": [
+    {
+     "flag": "BANDIT_ALIRA",
+     "is": true
+    }
+   ],
+   "i": 96
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Kill ",
+     "ru": "Убей "
+    },
+    {
+     "t": "kill",
+     "v": "Kraityn, Scarbearer"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Kraityn's Amulet"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road",
+      "ru": "Иди вдоль дороги"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "BANDIT_ALIRA",
+     "is": true
+    }
+   ],
+   "i": 97
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Forest Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_town",
+   "when": [
+    {
+     "flag": "BANDIT_ALIRA",
+     "is": true
+    }
+   ],
+   "i": 98
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Riverways",
+     "id": "1_2_7"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_7",
+   "when": [
+    {
+     "flag": "BANDIT_ALIRA",
+     "is": true
+    }
+   ],
+   "i": 99
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Wetlands",
+     "id": "1_2_12"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Look for 2 pillars near ",
+      "ru": "Ищи 2 колонны рядом с "
+     },
+     {
+      "t": "waypoint",
+      "v": "Waypoint"
+     },
+     {
+      "t": "text",
+      "v": ", follow the trail",
+      "ru": ", иди по следу"
+     }
+    ]
+   ],
+   "target": "1_2_12",
+   "when": [
+    {
+     "flag": "BANDIT_ALIRA",
+     "is": true
+    }
+   ],
+   "i": 100
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Oak, Skullbreaker"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Oak's Amulet"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "BANDIT_ALIRA",
+     "is": true
+    }
+   ],
+   "i": 101
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Western Forest",
+     "id": "1_2_9"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Search opposite direction of the encampment entrance",
+      "ru": "Ищи в стороне, противоположной входу в лагерь"
+     }
+    ]
+   ],
+   "target": "1_2_9",
+   "when": [
+    {
+     "flag": "BANDIT_ALIRA",
+     "is": true
+    }
+   ],
+   "i": 102
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Help ",
+     "ru": "Помоги "
+    },
+    {
+     "t": "kill",
+     "v": "Alira Darktongue"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "The Apex"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↓"
+     },
+     {
+      "t": "text",
+      "v": " look for the torch touching the road",
+      "ru": " ищи факел у самой дороги"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Follow the trail in the direction of the torch",
+      "ru": "Иди по следу в сторону факела"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "BANDIT_ALIRA",
+     "is": true
+    }
+   ],
+   "i": 103
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Kill ",
+     "ru": "Убей "
+    },
+    {
+     "t": "kill",
+     "v": "Captain Arteri"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road ",
+      "ru": "Иди вдоль дороги "
+     },
+     {
+      "t": "dir",
+      "v": "↙"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "BANDIT_ALIRA",
+     "is": true
+    }
+   ],
+   "i": 104
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Take ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Thaumetic Emblem"
+    },
+    {
+     "t": "text",
+     "v": ", activate ",
+     "ru": ", активируй "
+    },
+    {
+     "t": "quest_text",
+     "v": "Thaumetic Seal"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "BANDIT_ALIRA",
+     "is": true
+    }
+   ],
+   "i": 105
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Forest Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_town",
+   "when": [
+    {
+     "flag": "BANDIT_ALIRA",
+     "is": true
+    }
+   ],
+   "i": 106
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ Lioneye's Watch",
+     "id": "1_1_town"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_town",
+   "when": [
+    {
+     "flag": "BANDIT_ALIRA",
+     "is": true
+    }
+   ],
+   "i": 107
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Way Forward"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "BANDIT_ALIRA",
+     "is": true
+    }
+   ],
+   "i": 108
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Wetlands",
+     "id": "1_2_12"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_12",
+   "when": [
+    {
+     "flag": "BANDIT_ALIRA",
+     "is": true
+    }
+   ],
+   "i": 109
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Poison the ",
+     "ru": "Отрави "
+    },
+    {
+     "t": "quest_text",
+     "v": "Tree Roots"
+    },
+    {
+     "t": "text",
+     "v": " ➞ ",
+     "ru": " ➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Vaal Ruins",
+     "id": "1_2_11"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_11",
+   "when": [
+    {
+     "flag": "BANDIT_ALIRA",
+     "is": true
+    }
+   ],
+   "i": 110
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Riverways",
+     "id": "1_2_7"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_7",
+   "when": [
+    {
+     "flag": "BANDIT_KRAITYN",
+     "is": true
+    }
+   ],
+   "i": 111
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Wetlands",
+     "id": "1_2_12"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Look for 2 pillars near ",
+      "ru": "Ищи 2 колонны рядом с "
+     },
+     {
+      "t": "waypoint",
+      "v": "Waypoint"
+     },
+     {
+      "t": "text",
+      "v": ", follow the trail",
+      "ru": ", иди по следу"
+     }
+    ]
+   ],
+   "target": "1_2_12",
+   "when": [
+    {
+     "flag": "BANDIT_KRAITYN",
+     "is": true
+    }
+   ],
+   "i": 112
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Oak, Skullbreaker"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Oak's Amulet"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "BANDIT_KRAITYN",
+     "is": true
+    }
+   ],
+   "i": 113
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Western Forest",
+     "id": "1_2_9"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Search opposite direction of the encampment entrance",
+      "ru": "Ищи в стороне, противоположной входу в лагерь"
+     }
+    ]
+   ],
+   "target": "1_2_9",
+   "when": [
+    {
+     "flag": "BANDIT_KRAITYN",
+     "is": true
+    }
+   ],
+   "i": 114
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Kill ",
+     "ru": "Убей "
+    },
+    {
+     "t": "kill",
+     "v": "Alira Darktongue"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Alira's Amulet"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↓"
+     },
+     {
+      "t": "text",
+      "v": " look for the torch touching the road",
+      "ru": " ищи факел у самой дороги"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Follow the trail in the direction of the torch",
+      "ru": "Иди по следу в сторону факела"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "BANDIT_KRAITYN",
+     "is": true
+    }
+   ],
+   "i": 115
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Kill ",
+     "ru": "Убей "
+    },
+    {
+     "t": "kill",
+     "v": "Captain Arteri"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road ",
+      "ru": "Иди вдоль дороги "
+     },
+     {
+      "t": "dir",
+      "v": "↙"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "BANDIT_KRAITYN",
+     "is": true
+    }
+   ],
+   "i": 116
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Take ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Thaumetic Emblem"
+    },
+    {
+     "t": "text",
+     "v": ", activate ",
+     "ru": ", активируй "
+    },
+    {
+     "t": "quest_text",
+     "v": "Thaumetic Seal"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "BANDIT_KRAITYN",
+     "is": true
+    }
+   ],
+   "i": 117
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Forest Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_town",
+   "when": [
+    {
+     "flag": "BANDIT_KRAITYN",
+     "is": true
+    }
+   ],
+   "i": 118
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ Lioneye's Watch",
+     "id": "1_1_town"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_town",
+   "when": [
+    {
+     "flag": "BANDIT_KRAITYN",
+     "is": true
+    }
+   ],
+   "i": 119
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Way Forward"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "BANDIT_KRAITYN",
+     "is": true
+    }
+   ],
+   "i": 120
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Crossroads",
+     "id": "1_2_3"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_3",
+   "when": [
+    {
+     "flag": "BANDIT_KRAITYN",
+     "is": true
+    }
+   ],
+   "i": 121
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Broken Bridge",
+     "id": "1_2_4"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ]
+   ],
+   "target": "1_2_4",
+   "when": [
+    {
+     "flag": "BANDIT_KRAITYN",
+     "is": true
+    }
+   ],
+   "i": 122
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Help ",
+     "ru": "Помоги "
+    },
+    {
+     "t": "kill",
+     "v": "Kraityn, Scarbearer"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "The Apex"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road",
+      "ru": "Иди вдоль дороги"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "BANDIT_KRAITYN",
+     "is": true
+    }
+   ],
+   "i": 123
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Forest Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_town",
+   "when": [
+    {
+     "flag": "BANDIT_KRAITYN",
+     "is": true
+    }
+   ],
+   "i": 124
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Wetlands",
+     "id": "1_2_12"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_12",
+   "when": [
+    {
+     "flag": "BANDIT_KRAITYN",
+     "is": true
+    }
+   ],
+   "i": 125
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Poison the ",
+     "ru": "Отрави "
+    },
+    {
+     "t": "quest_text",
+     "v": "Tree Roots"
+    },
+    {
+     "t": "text",
+     "v": " ➞ ",
+     "ru": " ➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Vaal Ruins",
+     "id": "1_2_11"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_11",
+   "when": [
+    {
+     "flag": "BANDIT_KRAITYN",
+     "is": true
+    }
+   ],
+   "i": 126
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Crossroads",
+     "id": "1_2_3"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_3",
+   "when": [
+    {
+     "flag": "BANDIT_OAK",
+     "is": true
+    }
+   ],
+   "i": 127
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Broken Bridge",
+     "id": "1_2_4"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ]
+   ],
+   "target": "1_2_4",
+   "when": [
+    {
+     "flag": "BANDIT_OAK",
+     "is": true
+    }
+   ],
+   "i": 128
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Kill ",
+     "ru": "Убей "
+    },
+    {
+     "t": "kill",
+     "v": "Kraityn, Scarbearer"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Kraityn's Amulet"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road",
+      "ru": "Иди вдоль дороги"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "BANDIT_OAK",
+     "is": true
+    }
+   ],
+   "i": 129
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Forest Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_town",
+   "when": [
+    {
+     "flag": "BANDIT_OAK",
+     "is": true
+    }
+   ],
+   "i": 130
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Western Forest",
+     "id": "1_2_9"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_9",
+   "when": [
+    {
+     "flag": "BANDIT_OAK",
+     "is": true
+    }
+   ],
+   "i": 131
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Kill ",
+     "ru": "Убей "
+    },
+    {
+     "t": "kill",
+     "v": "Alira Darktongue"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Alira's Amulet"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↓"
+     },
+     {
+      "t": "text",
+      "v": " look for the torch touching the road",
+      "ru": " ищи факел у самой дороги"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Follow the trail in the direction of the torch",
+      "ru": "Иди по следу в сторону факела"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "BANDIT_OAK",
+     "is": true
+    }
+   ],
+   "i": 132
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Kill ",
+     "ru": "Убей "
+    },
+    {
+     "t": "kill",
+     "v": "Captain Arteri"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road ",
+      "ru": "Иди вдоль дороги "
+     },
+     {
+      "t": "dir",
+      "v": "↙"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "BANDIT_OAK",
+     "is": true
+    }
+   ],
+   "i": 133
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Take ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Thaumetic Emblem"
+    },
+    {
+     "t": "text",
+     "v": ", activate ",
+     "ru": ", активируй "
+    },
+    {
+     "t": "quest_text",
+     "v": "Thaumetic Seal"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "BANDIT_OAK",
+     "is": true
+    }
+   ],
+   "i": 134
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Forest Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_town",
+   "when": [
+    {
+     "flag": "BANDIT_OAK",
+     "is": true
+    }
+   ],
+   "i": 135
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ Lioneye's Watch",
+     "id": "1_1_town"
+    }
+   ],
+   "tips": [],
+   "target": "1_1_town",
+   "when": [
+    {
+     "flag": "BANDIT_OAK",
+     "is": true
+    }
+   ],
+   "i": 136
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Way Forward"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "BANDIT_OAK",
+     "is": true
+    }
+   ],
+   "i": 137
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Riverways",
+     "id": "1_2_7"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_7",
+   "when": [
+    {
+     "flag": "BANDIT_OAK",
+     "is": true
+    }
+   ],
+   "i": 138
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Wetlands",
+     "id": "1_2_12"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Look for 2 pillars near ",
+      "ru": "Ищи 2 колонны рядом с "
+     },
+     {
+      "t": "waypoint",
+      "v": "Waypoint"
+     },
+     {
+      "t": "text",
+      "v": ", follow the trail",
+      "ru": ", иди по следу"
+     }
+    ]
+   ],
+   "target": "1_2_12",
+   "when": [
+    {
+     "flag": "BANDIT_OAK",
+     "is": true
+    }
+   ],
+   "i": 139
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and help ",
+     "ru": "Найди и помоги "
+    },
+    {
+     "t": "kill",
+     "v": "Oak, Skullbreaker"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "The Apex"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "BANDIT_OAK",
+     "is": true
+    }
+   ],
+   "i": 140
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Poison the ",
+     "ru": "Отрави "
+    },
+    {
+     "t": "quest_text",
+     "v": "Tree Roots"
+    },
+    {
+     "t": "text",
+     "v": " ➞ ",
+     "ru": " ➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Vaal Ruins",
+     "id": "1_2_11"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Search opposite direction of the encampment entrance",
+      "ru": "Ищи в стороне, противоположной входу в лагерь"
+     }
+    ]
+   ],
+   "target": "1_2_11",
+   "when": [
+    {
+     "flag": "BANDIT_OAK",
+     "is": true
+    }
+   ],
+   "i": 141
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Northern Forest",
+     "id": "1_2_8"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "S shape or L shape leads to exit",
+      "ru": "Проход в форме S или L ведёт к выходу"
+     }
+    ]
+   ],
+   "target": "1_2_8",
+   "i": 142
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Caverns",
+     "id": "1_2_14_2"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_14_2",
+   "i": 143
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 144
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Ancient Pyramid",
+     "id": "1_2_14_3"
+    }
+   ],
+   "tips": [],
+   "target": "1_2_14_3",
+   "i": 145
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Pyramid Apex"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Vaal Oversoul"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "First floor exit will be in one of the 3 corners",
+      "ru": "Выход с первого этажа — в одном из 3 углов"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Remaining floors will have the exit diagonally across from the entrance",
+      "ru": "На остальных этажах выход по диагонали от входа"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Recommended Level: 20-22",
+      "ru": "Рекомендуемый уровень: 20-22"
+     }
+    ]
+   ],
+   "i": 146
+  },
+  {
+   "act": 2,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 147
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The City of Sarn",
+     "id": "1_3_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_1",
+   "i": 148
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 149
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Help and talk to ",
+     "ru": "Помоги и поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Clarissa"
+    }
+   ],
+   "tips": [],
+   "i": 150
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Sarn Encampment",
+     "id": "1_3_town"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_town",
+   "i": 151
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Slums",
+     "id": "1_3_2"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↑"
+     }
+    ]
+   ],
+   "target": "1_3_2",
+   "i": 152
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Crematorium",
+     "id": "1_3_3_1"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow Stairs",
+      "ru": "Иди по лестницам"
+     }
+    ]
+   ],
+   "target": "1_3_3_1",
+   "i": 153
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Complete ",
+     "ru": "Пройди "
+    },
+    {
+     "t": "trial",
+     "v": "Испытание Восхождения (Trial)"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 154
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Piety"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Tolman's Bracelet"
+    }
+   ],
+   "tips": [],
+   "i": 155
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 156
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Sarn Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_town",
+   "i": 157
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Talk to ",
+     "ru": "Поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Clarissa"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Sewer Keys"
+    }
+   ],
+   "tips": [],
+   "i": 158
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Lost in Love"
+    }
+   ],
+   "tips": [],
+   "i": 159
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Slums",
+     "id": "1_3_2"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↑"
+     }
+    ]
+   ],
+   "target": "1_3_2",
+   "i": 160
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Sewers",
+     "id": "1_3_10_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_10_1",
+   "i": 161
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find 1x",
+     "ru": "Найди 1x"
+    },
+    {
+     "t": "quest_text",
+     "v": "Platinum Bust"
+    }
+   ],
+   "tips": [],
+   "i": 162
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [],
+   "i": 163
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find 2x",
+     "ru": "Найди 2x"
+    },
+    {
+     "t": "quest_text",
+     "v": "Platinum Bust"
+    }
+   ],
+   "tips": [],
+   "i": 164
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Marketplace",
+     "id": "1_3_5"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_5",
+   "i": 165
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [],
+   "i": 166
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Catacombs",
+     "id": "1_3_6"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Look around nearby",
+      "ru": "Осмотрись рядом"
+     }
+    ]
+   ],
+   "target": "1_3_6",
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 167
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Complete ",
+     "ru": "Пройди "
+    },
+    {
+     "t": "trial",
+     "v": "Испытание Восхождения (Trial)"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 168
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 169
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Sarn Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_town",
+   "i": 170
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Victario's Secrets"
+    }
+   ],
+   "tips": [],
+   "i": 171
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Marketplace",
+     "id": "1_3_5"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_5",
+   "i": 172
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Battlefront",
+     "id": "1_3_7"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Search ",
+      "ru": "Ищи "
+     },
+     {
+      "t": "dir",
+      "v": "↑"
+     }
+    ]
+   ],
+   "target": "1_3_7",
+   "i": 173
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↖"
+     }
+    ]
+   ],
+   "i": 174
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and take ",
+     "ru": "Найди и возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Ribbon Spool"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↙"
+     }
+    ]
+   ],
+   "i": 175
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Solaris Temple Level 1",
+     "id": "1_3_8_1"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ]
+   ],
+   "target": "1_3_8_1",
+   "i": 176
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Solaris Temple Level 2",
+     "id": "1_3_8_2"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_8_2",
+   "i": 177
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Eternal Laboratory"
+    },
+    {
+     "t": "text",
+     "v": ", get ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 178
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Battlefront",
+     "id": "1_3_7"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_7",
+   "i": 179
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Docks",
+     "id": "1_3_9"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↖"
+     }
+    ]
+   ],
+   "target": "1_3_9",
+   "i": 180
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and take ",
+     "ru": "Найди и возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Thaumetic Sulphite"
+    }
+   ],
+   "tips": [],
+   "i": 181
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Sarn Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_town",
+   "i": 182
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Solaris Temple Level 2",
+     "id": "1_3_8_2"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_8_2",
+   "i": 183
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Talk to ",
+     "ru": "Поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Lady Dialla"
+    }
+   ],
+   "tips": [],
+   "i": 184
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Ribbon Spool"
+    }
+   ],
+   "tips": [],
+   "i": 185
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Fiery Dust"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Infernal Talc"
+    }
+   ],
+   "tips": [],
+   "i": 186
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Sewers",
+     "id": "1_3_10_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_10_1",
+   "i": 187
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Burn the ",
+     "ru": "Сожги "
+    },
+    {
+     "t": "quest_text",
+     "v": "Undying Blockage"
+    }
+   ],
+   "tips": [],
+   "i": 188
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 189
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Ebony Barracks",
+     "id": "1_3_13"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_13",
+   "i": 190
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [],
+   "i": 191
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Kill ",
+     "ru": "Убей "
+    },
+    {
+     "t": "kill",
+     "v": "General Gravicius"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↖"
+     }
+    ]
+   ],
+   "i": 192
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Lunaris Temple Level 1",
+     "id": "1_3_14_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_14_1",
+   "i": 193
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Lunaris Temple Level 2",
+     "id": "1_3_14_2"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_14_2",
+   "i": 194
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Piety"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Tower Key"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow stairs that are going up",
+      "ru": "Иди по лестницам, ведущим вверх"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "At the fork in the road with wagons, go the route with 1 wagon, not 2",
+      "ru": "На развилке с повозками иди туда, где 1 повозка, а не 2"
+     }
+    ]
+   ],
+   "i": 195
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 196
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Sarn Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_town",
+   "i": 197
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Piety's Pets"
+    }
+   ],
+   "tips": [],
+   "i": 198
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Sever the Right Hand"
+    }
+   ],
+   "tips": [],
+   "i": 199
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Ebony Barracks",
+     "id": "1_3_13"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_13",
+   "i": 200
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Imperial Gardens",
+     "id": "1_3_15"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ]
+   ],
+   "target": "1_3_15",
+   "i": 201
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road",
+      "ru": "Иди вдоль дороги"
+     }
+    ]
+   ],
+   "i": 202
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Complete ",
+     "ru": "Пройди "
+    },
+    {
+     "t": "trial",
+     "v": "Испытание Восхождения (Trial)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↑"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 203
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 204
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Sarn Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_town",
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 205
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Imperial Gardens",
+     "id": "1_3_15"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_15",
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 206
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Library",
+     "id": "1_3_17_1"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↖"
+     }
+    ]
+   ],
+   "target": "1_3_17_1",
+   "when": [
+    {
+     "flag": "LIBRARY",
+     "is": true
+    }
+   ],
+   "i": 207
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LIBRARY",
+     "is": true
+    }
+   ],
+   "i": 208
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find ",
+     "ru": "Найди "
+    },
+    {
+     "t": "generic",
+     "v": "Loose Candle"
+    },
+    {
+     "t": "text",
+     "v": " ➞ ",
+     "ru": " ➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Archives",
+     "id": "1_3_17_2"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Look for a candle in a narrow corridor",
+      "ru": "Ищи свечу в узком коридоре"
+     }
+    ]
+   ],
+   "target": "1_3_17_2",
+   "when": [
+    {
+     "flag": "LIBRARY",
+     "is": true
+    }
+   ],
+   "i": 209
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LIBRARY",
+     "is": true
+    }
+   ],
+   "i": 210
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find 4x",
+     "ru": "Найди 4x"
+    },
+    {
+     "t": "quest_text",
+     "v": "Golden Page"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LIBRARY",
+     "is": true
+    }
+   ],
+   "i": 211
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Sarn Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_town",
+   "when": [
+    {
+     "flag": "LIBRARY",
+     "is": true
+    }
+   ],
+   "i": 212
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Library",
+     "id": "1_3_17_1"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Put currency needed to buy skill gems in inventory",
+      "ru": "Положи в инвентарь валюту для покупки камней"
+     }
+    ]
+   ],
+   "target": "1_3_17_1",
+   "when": [
+    {
+     "flag": "LIBRARY",
+     "is": true
+    }
+   ],
+   "i": 213
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "A Fixture of Fate"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LIBRARY",
+     "is": true
+    }
+   ],
+   "i": 214
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Imperial Gardens",
+     "id": "1_3_15"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_15",
+   "when": [
+    {
+     "flag": "LIBRARY",
+     "is": true
+    }
+   ],
+   "i": 215
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Sceptre of God",
+     "id": "1_3_18_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_18_1",
+   "i": 216
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Upper Sceptre of God",
+     "id": "1_3_18_2"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Stairs spawn in one of the corners",
+      "ru": "Лестница появляется в одном из углов"
+     }
+    ]
+   ],
+   "target": "1_3_18_2",
+   "i": 217
+  },
+  {
+   "act": 3,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Tower Rooftop"
+    },
+    {
+     "t": "text",
+     "v": ", Kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Dominus, High Templar"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Look for barricades",
+      "ru": "Ищи баррикады"
+     }
+    ]
+   ],
+   "i": 218
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Aqueduct",
+     "id": "1_4_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_1",
+   "i": 219
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "Highgate",
+     "id": "1_4_town"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_town",
+   "i": 220
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Dried Lake",
+     "id": "1_4_2"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_2",
+   "i": 221
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Voll, Emperor of Purity"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Deshret's Banner"
+    }
+   ],
+   "tips": [],
+   "i": 222
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 223
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Highgate"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_town",
+   "i": 224
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Break ",
+     "ru": "Сломай "
+    },
+    {
+     "t": "quest_text",
+     "v": "Deshret's Seal"
+    }
+   ],
+   "tips": [],
+   "i": 225
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Breaking the Seal"
+    }
+   ],
+   "tips": [],
+   "i": 226
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Mines Level 1",
+     "id": "1_4_3_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_3_1",
+   "i": 227
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 228
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Mines Level 2",
+     "id": "1_4_3_2"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_3_2",
+   "i": 229
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Free ",
+     "ru": "Освободи "
+    },
+    {
+     "t": "quest_text",
+     "v": "Deshret"
+    }
+   ],
+   "tips": [],
+   "i": 230
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Crystal Veins",
+     "id": "1_4_3_3"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_3_3",
+   "i": 231
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 232
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ Highgate",
+     "id": "1_4_town"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_town",
+   "i": 233
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "An Indomitable Spirit"
+    }
+   ],
+   "tips": [],
+   "i": 234
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Sarn Encampment",
+     "id": "1_3_town"
+    }
+   ],
+   "tips": [],
+   "target": "1_3_town",
+   "i": 235
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "Aspirants' Plaza",
+     "id": "Labyrinth_Airlock"
+    },
+    {
+     "t": "text",
+     "v": ", get ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [],
+   "target": "Labyrinth_Airlock",
+   "i": 236
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "trial",
+     "v": "Лабиринт (normal)"
+    }
+   ],
+   "tips": [],
+   "i": 237
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 238
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Crystal Veins",
+     "id": "1_4_3_3"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_3_3",
+   "i": 239
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "Daresso's Dream",
+     "id": "1_4_5_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_5_1",
+   "i": 240
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Grand Arena",
+     "id": "1_4_5_2"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_5_2",
+   "i": 241
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 242
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Crystal Veins",
+     "id": "1_4_3_3"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_3_3",
+   "i": 243
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "Kaom's Dream",
+     "id": "1_4_4_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_4_1",
+   "i": 244
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "Kaom's Stronghold",
+     "id": "1_4_4_3"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Follow Bridges",
+      "ru": "Иди по мостам"
+     }
+    ]
+   ],
+   "target": "1_4_4_3",
+   "i": 245
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 246
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Caldera of the King"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "King Kaom"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "The Eye of Fury"
+    }
+   ],
+   "tips": [],
+   "i": 247
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "portal",
+     "v": "Портал: используй"
+    }
+   ],
+   "tips": [],
+   "i": 248
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Grand Arena",
+     "id": "1_4_5_2"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_5_2",
+   "i": 249
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "The Ring of Blades"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Daresso, King of Swords"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "The Eye of Desire"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↙"
+     },
+     {
+      "t": "text",
+      "v": " follow the exits keeping ",
+      "ru": " иди по выходам, держась "
+     },
+     {
+      "t": "dir",
+      "v": "←"
+     }
+    ]
+   ],
+   "i": 250
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Highgate"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_town",
+   "i": 251
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Crystal Veins",
+     "id": "1_4_3_3"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_3_3",
+   "i": 252
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Talk to ",
+     "ru": "Поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Lady Dialla"
+    }
+   ],
+   "tips": [],
+   "i": 253
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Belly of the Beast Level 1",
+     "id": "1_4_6_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_6_1",
+   "i": 254
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Belly of the Beast Level 2",
+     "id": "1_4_6_2"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_6_2",
+   "i": 255
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "The Bowels of the Beast"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Piety, the Abomination"
+    }
+   ],
+   "tips": [],
+   "i": 256
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Talk to ",
+     "ru": "Поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Piety"
+    }
+   ],
+   "tips": [],
+   "i": 257
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 258
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Harvest",
+     "id": "1_4_6_3"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_6_3",
+   "i": 259
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Doedre Darktongue"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Malachai's Lungs"
+    }
+   ],
+   "tips": [],
+   "i": 260
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Maligaro, The Inquisitor"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Malachai's Heart"
+    }
+   ],
+   "tips": [],
+   "i": 261
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Shavronne of Umbra"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Malachai's Entrails"
+    }
+   ],
+   "tips": [],
+   "i": 262
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Corpus Malachus"
+    }
+   ],
+   "tips": [],
+   "i": 263
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "The Black Core"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Malachai, The Nightmare"
+    }
+   ],
+   "tips": [],
+   "i": 264
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Highgate"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_town",
+   "i": 265
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Eternal Nightmare"
+    }
+   ],
+   "tips": [],
+   "i": 266
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Ascent",
+     "id": "1_4_7"
+    }
+   ],
+   "tips": [],
+   "target": "1_4_7",
+   "i": 267
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 268
+  },
+  {
+   "act": 4,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Activate ",
+     "ru": "Активируй "
+    },
+    {
+     "t": "quest_text",
+     "v": "The Resonator"
+    },
+    {
+     "t": "text",
+     "v": ", use ",
+     "ru": ", используй "
+    },
+    {
+     "t": "quest_text",
+     "v": "Oriath Portal"
+    }
+   ],
+   "tips": [],
+   "i": 269
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Slave Pens",
+     "id": "1_5_1"
+    }
+   ],
+   "tips": [],
+   "target": "1_5_1",
+   "i": 270
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Overseer Krow"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↓"
+     },
+     {
+      "t": "text",
+      "v": " until you find the hanged Karui",
+      "ru": " пока не найдёшь повешенного каруи"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Loop around clockwise to go ",
+      "ru": "Обойди по часовой стрелке и иди "
+     },
+     {
+      "t": "dir",
+      "v": "←"
+     }
+    ]
+   ],
+   "i": 271
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "Overseer's Tower",
+     "id": "1_5_town"
+    }
+   ],
+   "tips": [],
+   "target": "1_5_town",
+   "i": 272
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Return to Oriath"
+    }
+   ],
+   "tips": [],
+   "i": 273
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Control Blocks",
+     "id": "1_5_2"
+    }
+   ],
+   "tips": [],
+   "target": "1_5_2",
+   "i": 274
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and take ",
+     "ru": "Найди и возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Miasmeter"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "←"
+     },
+     {
+      "t": "text",
+      "v": " as much as possible",
+      "ru": " как можно дальше"
+     }
+    ]
+   ],
+   "i": 275
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Justicar Casticus"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Eyes of Zeal"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     },
+     {
+      "t": "text",
+      "v": " from ",
+      "ru": " от "
+     },
+     {
+      "t": "quest_text",
+      "v": "Miasmeter"
+     }
+    ]
+   ],
+   "i": 276
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "Oriath Square",
+     "id": "1_5_3"
+    }
+   ],
+   "tips": [],
+   "target": "1_5_3",
+   "i": 277
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Templar Courts",
+     "id": "1_5_4"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ]
+   ],
+   "target": "1_5_4",
+   "i": 278
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Chamber of Innocence",
+     "id": "1_5_5"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Loop around clockwise",
+      "ru": "Обойди по часовой стрелке"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Farm Level: 40-42",
+      "ru": "Уровень для фарма: 40-42"
+     }
+    ]
+   ],
+   "target": "1_5_5",
+   "i": 279
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 280
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Sanctum of Innocence"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "High Templar Avarius"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↖"
+     },
+     {
+      "t": "text",
+      "v": " counter-clockwise spiral",
+      "ru": " спираль против часовой стрелки"
+     }
+    ]
+   ],
+   "i": 281
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Overseer's Tower"
+    }
+   ],
+   "tips": [],
+   "target": "1_5_town",
+   "i": 282
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Key to Freedom"
+    }
+   ],
+   "tips": [],
+   "i": 283
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "In Service to Science"
+    }
+   ],
+   "tips": [],
+   "i": 284
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Death to Purity"
+    }
+   ],
+   "tips": [],
+   "i": 285
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Chamber of Innocence",
+     "id": "1_5_5"
+    }
+   ],
+   "tips": [],
+   "target": "1_5_5",
+   "i": 286
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Torched Courts",
+     "id": "1_5_4b"
+    }
+   ],
+   "tips": [],
+   "target": "1_5_4b",
+   "i": 287
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Ruined Square",
+     "id": "1_5_3b"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Loop around counter-clockwise",
+      "ru": "Обойди против часовой стрелки"
+     }
+    ]
+   ],
+   "target": "1_5_3b",
+   "i": 288
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↖"
+     }
+    ]
+   ],
+   "i": 289
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Ossuary",
+     "id": "1_5_6"
+    }
+   ],
+   "tips": [],
+   "target": "1_5_6",
+   "i": 290
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and take ",
+     "ru": "Найди и возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Sign of Purity"
+    }
+   ],
+   "tips": [],
+   "i": 291
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 292
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Overseer's Tower"
+    }
+   ],
+   "tips": [],
+   "target": "1_5_town",
+   "i": 293
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Ruined Square",
+     "id": "1_5_3b"
+    }
+   ],
+   "tips": [],
+   "target": "1_5_3b",
+   "i": 294
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Reliquary",
+     "id": "1_5_7"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↙"
+     },
+     {
+      "t": "text",
+      "v": " find the plaza",
+      "ru": " найди площадь"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↓"
+     }
+    ]
+   ],
+   "target": "1_5_7",
+   "i": 295
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find 3x",
+     "ru": "Найди 3x"
+    },
+    {
+     "t": "quest_text",
+     "v": "Kitava's Torment"
+    },
+    {
+     "t": "text",
+     "v": ", search in the corners of the map",
+     "ru": ", ищи в углах карты"
+    }
+   ],
+   "tips": [],
+   "i": 296
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 297
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Overseer's Tower"
+    }
+   ],
+   "tips": [],
+   "target": "1_5_town",
+   "i": 298
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Kitava's Torments"
+    }
+   ],
+   "tips": [],
+   "i": 299
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Ruined Square",
+     "id": "1_5_3b"
+    }
+   ],
+   "tips": [],
+   "target": "1_5_3b",
+   "i": 300
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Cathedral Rooftop",
+     "id": "1_5_8"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↙"
+     }
+    ]
+   ],
+   "target": "1_5_8",
+   "i": 301
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Cathedral Apex"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Kitava, the Insatiable"
+    }
+   ],
+   "tips": [],
+   "i": 302
+  },
+  {
+   "act": 5,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Talk to ",
+     "ru": "Поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Lilly Roth"
+    },
+    {
+     "t": "text",
+     "v": ", Sail to Wraeclast",
+     "ru": ", отплыви в Рэкласт"
+    }
+   ],
+   "tips": [],
+   "i": 303
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "Lioneye's Watch",
+     "id": "2_6_town"
+    }
+   ],
+   "tips": [],
+   "target": "2_6_town",
+   "i": 304
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Twilight Strand",
+     "id": "2_6_1"
+    }
+   ],
+   "tips": [],
+   "target": "2_6_1",
+   "i": 305
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Kill ",
+     "ru": "Убей "
+    },
+    {
+     "t": "kill",
+     "v": "Everything"
+    }
+   ],
+   "tips": [],
+   "i": 306
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Lioneye's Watch"
+    }
+   ],
+   "tips": [],
+   "target": "2_6_town",
+   "i": 307
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Fallen from Grace"
+    }
+   ],
+   "tips": [],
+   "i": 308
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Coast",
+     "id": "2_6_2"
+    }
+   ],
+   "tips": [],
+   "target": "2_6_2",
+   "i": 309
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Mud Flats",
+     "id": "2_6_4"
+    }
+   ],
+   "tips": [],
+   "target": "2_6_4",
+   "i": 310
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "The Dishonoured Queen"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Eye of Conquest"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "dir",
+      "v": "↗"
+     },
+     {
+      "t": "text",
+      "v": " corner of area, normally by a house",
+      "ru": " угол зоны, обычно возле дома"
+     }
+    ]
+   ],
+   "i": 311
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Karui Fortress",
+     "id": "2_6_5"
+    }
+   ],
+   "tips": [],
+   "target": "2_6_5",
+   "i": 312
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Tukohama's Keep"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Tukohama, Karui God of War"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Find and kill the pack of monster on the island ",
+      "ru": "Найди и убей пачку монстров на острове "
+     },
+     {
+      "t": "dir",
+      "v": "↙"
+     },
+     {
+      "t": "text",
+      "v": " for a ",
+      "ru": " в поисках "
+     },
+     {
+      "t": "generic",
+      "v": "Tattoo"
+     }
+    ]
+   ],
+   "i": 313
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 314
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Ridge",
+     "id": "2_6_6"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↑"
+     }
+    ]
+   ],
+   "target": "2_6_6",
+   "i": 315
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Lower Prison",
+     "id": "2_6_7_1"
+    }
+   ],
+   "tips": [],
+   "target": "2_6_7_1",
+   "i": 316
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Complete ",
+     "ru": "Пройди "
+    },
+    {
+     "t": "trial",
+     "v": "Испытание Восхождения (Trial)"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 317
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 318
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "Shavronne's Tower",
+     "id": "2_6_7_2"
+    }
+   ],
+   "tips": [],
+   "target": "2_6_7_2",
+   "i": 319
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Prison Rooftop"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Shavronne the Returned"
+    },
+    {
+     "t": "text",
+     "v": " & ",
+     "ru": " и "
+    },
+    {
+     "t": "kill",
+     "v": "Reassembled Brutus"
+    }
+   ],
+   "tips": [],
+   "i": 320
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "The Warden's Chambers"
+    }
+   ],
+   "tips": [],
+   "i": 321
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 322
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "Prisoner's Gate",
+     "id": "2_6_8"
+    }
+   ],
+   "tips": [],
+   "target": "2_6_8",
+   "i": 323
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Valley of the Fire Drinker"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Abberath, the Cloven One"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go down the ledge next to the road",
+      "ru": "Спустись с уступа рядом с дорогой"
+     }
+    ]
+   ],
+   "i": 324
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "portal",
+     "v": "Портал: используй"
+    }
+   ],
+   "tips": [],
+   "i": 325
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Cloven One"
+    }
+   ],
+   "tips": [],
+   "i": 326
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ Prisoner's Gate",
+     "id": "2_6_8"
+    }
+   ],
+   "tips": [],
+   "target": "2_6_8",
+   "i": 327
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Western Forest",
+     "id": "2_6_9"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road",
+      "ru": "Иди вдоль дороги"
+     }
+    ]
+   ],
+   "target": "2_6_9",
+   "i": 328
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Look for the torch touching the road",
+      "ru": "Ищи факел у самой дороги"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Follow the trail in the direction of the torch",
+      "ru": "Иди по следу в сторону факела"
+     }
+    ]
+   ],
+   "i": 329
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Riverways",
+     "id": "2_6_10"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road",
+      "ru": "Иди вдоль дороги"
+     }
+    ]
+   ],
+   "target": "2_6_10",
+   "i": 330
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road",
+      "ru": "Иди вдоль дороги"
+     }
+    ]
+   ],
+   "i": 331
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Wetlands",
+     "id": "2_6_11"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Look for 2 pillars near ",
+      "ru": "Ищи 2 колонны рядом с "
+     },
+     {
+      "t": "waypoint",
+      "v": "Waypoint"
+     },
+     {
+      "t": "text",
+      "v": ", follow the trail",
+      "ru": ", иди по следу"
+     }
+    ]
+   ],
+   "target": "2_6_11",
+   "i": 332
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "The Spawning Ground"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Ryslatha, the Puppet Mistress"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↖"
+     }
+    ]
+   ],
+   "i": 333
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Lioneye's Watch"
+    }
+   ],
+   "tips": [],
+   "target": "2_6_town",
+   "i": 334
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Father of War"
+    }
+   ],
+   "tips": [],
+   "i": 335
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Essence of Umbra"
+    }
+   ],
+   "tips": [],
+   "i": 336
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Puppet Mistress"
+    }
+   ],
+   "tips": [],
+   "i": 337
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Riverways",
+     "id": "2_6_10"
+    }
+   ],
+   "tips": [],
+   "target": "2_6_10",
+   "i": 338
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Southern Forest",
+     "id": "2_6_12"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road until it ends",
+      "ru": "Иди по дороге до конца"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↘"
+     }
+    ]
+   ],
+   "target": "2_6_12",
+   "i": 339
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Cavern of Anger",
+     "id": "2_6_13"
+    }
+   ],
+   "tips": [],
+   "target": "2_6_13",
+   "i": 340
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Take ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "The Black Flag"
+    }
+   ],
+   "tips": [],
+   "i": 341
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Beacon",
+     "id": "2_6_14"
+    }
+   ],
+   "tips": [],
+   "target": "2_6_14",
+   "i": 342
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the shore",
+      "ru": "Иди вдоль берега"
+     }
+    ]
+   ],
+   "i": 343
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Complete ",
+     "ru": "Пройди "
+    },
+    {
+     "t": "quest_text",
+     "v": "Pillar Push"
+    }
+   ],
+   "tips": [],
+   "i": 344
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Light the ",
+     "ru": "Зажги "
+    },
+    {
+     "t": "quest_text",
+     "v": "Beacon"
+    },
+    {
+     "t": "text",
+     "v": ", throw in ",
+     "ru": ", брось в "
+    },
+    {
+     "t": "quest_text",
+     "v": "The Black Flag"
+    }
+   ],
+   "tips": [],
+   "i": 345
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Talk to ",
+     "ru": "Поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Weylam Roth"
+    },
+    {
+     "t": "text",
+     "v": ", sail to ",
+     "ru": ", отплыви в "
+    },
+    {
+     "t": "area",
+     "v": "The Brine King's Reef",
+     "id": "2_6_15"
+    }
+   ],
+   "tips": [],
+   "target": "2_6_15",
+   "i": 346
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "The Bring King's Throne"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Tsoagoth, The Brine King"
+    }
+   ],
+   "tips": [],
+   "i": 347
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Lioneye's Watch"
+    }
+   ],
+   "tips": [],
+   "target": "2_6_town",
+   "i": 348
+  },
+  {
+   "act": 6,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Select ",
+     "ru": "Выбери "
+    },
+    {
+     "t": "generic",
+     "v": "Pantheons"
+    }
+   ],
+   "tips": [],
+   "i": 349
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Bridge Encampment",
+     "id": "2_7_town"
+    }
+   ],
+   "tips": [],
+   "target": "2_7_town",
+   "i": 350
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Broken Bridge",
+     "id": "2_7_1"
+    }
+   ],
+   "tips": [],
+   "target": "2_7_1",
+   "i": 351
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and take ",
+     "ru": "Найди и возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Silver Locket"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road, look for the broken ",
+      "ru": "Иди по дороге, ищи сломанный "
+     },
+     {
+      "t": "waypoint",
+      "v": "Waypoint"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 352
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Crossroads",
+     "id": "2_7_2"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road",
+      "ru": "Иди вдоль дороги"
+     }
+    ]
+   ],
+   "target": "2_7_2",
+   "i": 353
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [],
+   "i": 354
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Fellshrine Ruins",
+     "id": "2_7_3"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↘"
+     }
+    ]
+   ],
+   "target": "2_7_3",
+   "i": 355
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Crypt",
+     "id": "2_7_4"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road",
+      "ru": "Иди вдоль дороги"
+     }
+    ]
+   ],
+   "target": "2_7_4",
+   "i": 356
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Complete ",
+     "ru": "Пройди "
+    },
+    {
+     "t": "trial",
+     "v": "Испытание Восхождения (Trial)"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 357
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 358
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find ",
+     "ru": "Найди "
+    },
+    {
+     "t": "generic",
+     "v": "Sarcophagus"
+    },
+    {
+     "t": "text",
+     "v": " to next floor",
+     "ru": " на следующий этаж"
+    }
+   ],
+   "tips": [],
+   "i": 359
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and take ",
+     "ru": "Найди и возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Maligaro's Map"
+    }
+   ],
+   "tips": [],
+   "i": 360
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Bridge Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "2_7_town",
+   "i": 361
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Crossroads",
+     "id": "2_7_2"
+    }
+   ],
+   "tips": [],
+   "target": "2_7_2",
+   "i": 362
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Chamber of Sins Level 1",
+     "id": "2_7_5_1"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↖"
+     }
+    ]
+   ],
+   "target": "2_7_5_1",
+   "i": 363
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 364
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [],
+   "i": 365
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Activate ",
+     "ru": "Активируй "
+    },
+    {
+     "t": "quest_text",
+     "v": "Map Device"
+    },
+    {
+     "t": "text",
+     "v": " with ",
+     "ru": " с "
+    },
+    {
+     "t": "quest_text",
+     "v": "Maligaro's Map"
+    }
+   ],
+   "tips": [],
+   "i": 366
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "Maligaro's Sanctum",
+     "id": "2_7_5_map"
+    }
+   ],
+   "tips": [],
+   "target": "2_7_5_map",
+   "i": 367
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Maligaro's Workshop"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Maligaro, the Artist"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Black Venom"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow edges of the zone and cross bridges in the corners",
+      "ru": "Иди по краям зоны, переходи мосты в углах"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Typically bridges spawn in the opposite diagonal corners",
+      "ru": "Обычно мосты в противоположных по диагонали углах"
+     }
+    ]
+   ],
+   "i": 368
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Bridge Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "2_7_town",
+   "i": 369
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Essence of the Artist"
+    }
+   ],
+   "tips": [],
+   "i": 370
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Silver Locket"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 371
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Chamber of Sins Level 1",
+     "id": "2_7_5_1"
+    }
+   ],
+   "tips": [],
+   "target": "2_7_5_1",
+   "i": 372
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Web of Secrets"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Obsidian Key"
+    }
+   ],
+   "tips": [],
+   "i": 373
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Chamber of Sins Level 2",
+     "id": "2_7_5_2"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go in same direction as ",
+      "ru": "Иди в ту же сторону, что и "
+     },
+     {
+      "t": "waypoint",
+      "v": "Waypoint"
+     }
+    ]
+   ],
+   "target": "2_7_5_2",
+   "i": 374
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Complete ",
+     "ru": "Пройди "
+    },
+    {
+     "t": "trial",
+     "v": "Испытание Восхождения (Trial)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Find the switch hidden behind ",
+      "ru": "Найди рычаг, спрятанный за "
+     },
+     {
+      "t": "generic",
+      "v": "Trial of Ascendancy Plaque"
+     },
+     {
+      "t": "text",
+      "v": " to access ",
+      "ru": " чтобы открыть "
+     },
+     {
+      "t": "generic",
+      "v": "Hidden Gem: Quality"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 375
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 376
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Open ",
+     "ru": "Открой "
+    },
+    {
+     "t": "generic",
+     "v": "Secret Passage"
+    },
+    {
+     "t": "text",
+     "v": " ➞ ",
+     "ru": " ➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Den",
+     "id": "2_7_6"
+    }
+   ],
+   "tips": [],
+   "target": "2_7_6",
+   "i": 377
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Ashen Fields",
+     "id": "2_7_7"
+    }
+   ],
+   "tips": [],
+   "target": "2_7_7",
+   "i": 378
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "The Forest Encampment"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Greust, Lord of the Forest"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↙"
+     }
+    ]
+   ],
+   "i": 379
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Northern Forest",
+     "id": "2_7_8"
+    }
+   ],
+   "tips": [],
+   "target": "2_7_8",
+   "i": 380
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [],
+   "i": 381
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Causeway",
+     "id": "2_7_10"
+    }
+   ],
+   "tips": [],
+   "target": "2_7_10",
+   "i": 382
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 383
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and take ",
+     "ru": "Найди и возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Kishara's Star"
+    }
+   ],
+   "tips": [],
+   "i": 384
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Vaal City",
+     "id": "2_7_11"
+    }
+   ],
+   "tips": [],
+   "target": "2_7_11",
+   "i": 385
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find ",
+     "ru": "Найди "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [],
+   "i": 386
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Northern Forest",
+     "id": "2_7_8"
+    }
+   ],
+   "tips": [],
+   "target": "2_7_8",
+   "i": 387
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Dread Thicket",
+     "id": "2_7_9"
+    }
+   ],
+   "tips": [],
+   "target": "2_7_9",
+   "i": 388
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and take 7x",
+     "ru": "Найди и возьми 7x"
+    },
+    {
+     "t": "quest_text",
+     "v": "Firefly"
+    }
+   ],
+   "tips": [],
+   "i": 389
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 390
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Den of Despair"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Gruthkul, Mother of Despair"
+    }
+   ],
+   "tips": [],
+   "i": 391
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "portal",
+     "v": "Портал: используй"
+    }
+   ],
+   "tips": [],
+   "i": 392
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Master of a Million Faces"
+    }
+   ],
+   "tips": [],
+   "i": 393
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Queen of Despair"
+    }
+   ],
+   "tips": [],
+   "i": 394
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Kishara's Star"
+    }
+   ],
+   "tips": [],
+   "i": 395
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ Aspirants' Plaza",
+     "id": "Labyrinth_Airlock"
+    }
+   ],
+   "tips": [],
+   "target": "Labyrinth_Airlock",
+   "i": 396
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "trial",
+     "v": "Лабиринт (cruel)"
+    }
+   ],
+   "tips": [],
+   "i": 397
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 398
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Vaal City",
+     "id": "2_7_11"
+    }
+   ],
+   "tips": [],
+   "target": "2_7_11",
+   "i": 399
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Lighting the Way"
+    }
+   ],
+   "tips": [],
+   "i": 400
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Temple of Decay Level 1",
+     "id": "2_7_12_1"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "In the room with a central pit, look ",
+      "ru": "В комнате с ямой в центре ищи "
+     },
+     {
+      "t": "dir",
+      "v": "↙"
+     },
+     {
+      "t": "text",
+      "v": " or ",
+      "ru": " или "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     },
+     {
+      "t": "text",
+      "v": " for a side area containing a ",
+      "ru": " боковую зону, где есть "
+     },
+     {
+      "t": "generic",
+      "v": "Corrupted Unique"
+     }
+    ]
+   ],
+   "target": "2_7_12_1",
+   "i": 401
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Temple of Decay Level 2",
+     "id": "2_7_12_2"
+    }
+   ],
+   "tips": [],
+   "target": "2_7_12_2",
+   "i": 402
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 403
+  },
+  {
+   "act": 7,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Arakaali's Web"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Arakaali, Spinner of Shadows"
+    }
+   ],
+   "tips": [],
+   "i": 404
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Sarn Ramparts",
+     "id": "2_8_1"
+    }
+   ],
+   "tips": [],
+   "target": "2_8_1",
+   "i": 405
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Sarn Encampment",
+     "id": "2_8_town"
+    }
+   ],
+   "tips": [],
+   "target": "2_8_town",
+   "i": 406
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Toxic Conduits",
+     "id": "2_8_2_1"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "←"
+     }
+    ]
+   ],
+   "target": "2_8_2_1",
+   "i": 407
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "Doedre's Cesspool",
+     "id": "2_8_2_2"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Black splashes of paint on ground points to the right direction to go",
+      "ru": "Чёрные брызги краски на земле указывают верное направление"
+     }
+    ]
+   ],
+   "target": "2_8_2_2",
+   "i": 408
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "The Cauldron"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Doedre the Vile"
+    }
+   ],
+   "tips": [],
+   "i": 409
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Sewer Outlet"
+    }
+   ],
+   "tips": [],
+   "i": 410
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 411
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Quay",
+     "id": "2_8_8"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ]
+   ],
+   "target": "2_8_8",
+   "i": 412
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and take ",
+     "ru": "Найди и возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Ankh of Eternity"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow ",
+      "ru": "Иди по "
+     },
+     {
+      "t": "dir",
+      "v": "←"
+     },
+     {
+      "t": "text",
+      "v": " wall",
+      "ru": " стене"
+     }
+    ]
+   ],
+   "i": 413
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Resurrection Site"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↘"
+     }
+    ]
+   ],
+   "i": 414
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Talk to ",
+     "ru": "Поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Clarissa"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Tolman"
+    }
+   ],
+   "tips": [],
+   "i": 415
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Grain Gate",
+     "id": "2_8_9"
+    }
+   ],
+   "tips": [],
+   "target": "2_8_9",
+   "i": 416
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Gemling Legionnaires"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the dead guards by doorways",
+      "ru": "Иди по мёртвым стражникам у дверных проёмов"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Look for a book icon",
+      "ru": "Ищи значок книги"
+     }
+    ]
+   ],
+   "i": 417
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Imperial Fields",
+     "id": "2_8_10"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the dead guards by doorways",
+      "ru": "Иди по мёртвым стражникам у дверных проёмов"
+     }
+    ]
+   ],
+   "target": "2_8_10",
+   "i": 418
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Solaris Temple Level 1",
+     "id": "2_8_12_1"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Follow the road until ",
+      "ru": "Иди по дороге, пока "
+     },
+     {
+      "t": "waypoint",
+      "v": "Waypoint"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↖"
+     }
+    ]
+   ],
+   "target": "2_8_12_1",
+   "i": 419
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [],
+   "i": 420
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Solaris Temple Level 2",
+     "id": "2_8_12_2"
+    }
+   ],
+   "tips": [],
+   "target": "2_8_12_2",
+   "i": 421
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Dawn, Harbinger of Solaris"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Sun Orb"
+    }
+   ],
+   "tips": [],
+   "i": 422
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 423
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Sarn Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "2_8_town",
+   "i": 424
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Essence of the Hag"
+    }
+   ],
+   "tips": [],
+   "i": 425
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Gemling Legion"
+    }
+   ],
+   "tips": [],
+   "i": 426
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Love is Dead"
+    }
+   ],
+   "tips": [],
+   "i": 427
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Solaris Temple Level 1",
+     "id": "2_8_12_1"
+    }
+   ],
+   "tips": [],
+   "target": "2_8_12_1",
+   "i": 428
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Solaris Concourse",
+     "id": "2_8_11"
+    }
+   ],
+   "tips": [],
+   "target": "2_8_11",
+   "i": 429
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Harbour Bridge",
+     "id": "2_8_13"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↙"
+     }
+    ]
+   ],
+   "target": "2_8_13",
+   "i": 430
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Lunaris Concourse",
+     "id": "2_8_6"
+    }
+   ],
+   "tips": [],
+   "target": "2_8_6",
+   "i": 431
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↖"
+     }
+    ]
+   ],
+   "i": 432
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Lunaris Temple Level 1",
+     "id": "2_8_7_1_"
+    }
+   ],
+   "tips": [],
+   "target": "2_8_7_1_",
+   "i": 433
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Lunaris Temple Level 2",
+     "id": "2_8_7_2"
+    }
+   ],
+   "tips": [],
+   "target": "2_8_7_2",
+   "i": 434
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Dusk, Harbinger of Lunaris"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Moon Orb"
+    }
+   ],
+   "tips": [],
+   "i": 435
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 436
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ The Sarn Encampment"
+    }
+   ],
+   "tips": [],
+   "target": "2_8_town",
+   "i": 437
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Lunaris Concourse",
+     "id": "2_8_6"
+    }
+   ],
+   "tips": [],
+   "target": "2_8_6",
+   "i": 438
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Harbour Bridge",
+     "id": "2_8_13"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↘"
+     }
+    ]
+   ],
+   "target": "2_8_13",
+   "i": 439
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "The Sky Shrine"
+    },
+    {
+     "t": "text",
+     "v": ", activate ",
+     "ru": ", активируй "
+    },
+    {
+     "t": "generic",
+     "v": "Statue of the Sisters"
+    }
+   ],
+   "tips": [],
+   "i": 440
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Kill ",
+     "ru": "Убей "
+    },
+    {
+     "t": "kill",
+     "v": "Lunaris, Eternal Moon"
+    },
+    {
+     "t": "text",
+     "v": " & ",
+     "ru": " и "
+    },
+    {
+     "t": "kill",
+     "v": "Solaris, Eternal Sun"
+    }
+   ],
+   "tips": [],
+   "i": 441
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Blood Aqueduct",
+     "id": "2_9_1"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Farm Level: 58-62",
+      "ru": "Уровень для фарма: 58-62"
+     }
+    ]
+   ],
+   "target": "2_9_1",
+   "i": 442
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "Highgate",
+     "id": "2_9_town"
+    }
+   ],
+   "tips": [],
+   "target": "2_9_town",
+   "i": 443
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Lunaris Concourse",
+     "id": "2_8_6"
+    }
+   ],
+   "tips": [],
+   "target": "2_8_6",
+   "i": 444
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Bath House",
+     "id": "2_8_5"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↓"
+     }
+    ]
+   ],
+   "target": "2_8_5",
+   "i": 445
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Complete ",
+     "ru": "Пройди "
+    },
+    {
+     "t": "trial",
+     "v": "Испытание Восхождения (Trial)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Search ",
+      "ru": "Ищи "
+     },
+     {
+      "t": "dir",
+      "v": "←"
+     },
+     {
+      "t": "text",
+      "v": " side",
+      "ru": " сторона"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 446
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 447
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The High Gardens",
+     "id": "2_8_4"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Search ",
+      "ru": "Ищи "
+     },
+     {
+      "t": "dir",
+      "v": "←"
+     },
+     {
+      "t": "text",
+      "v": " side",
+      "ru": " сторона"
+     }
+    ]
+   ],
+   "target": "2_8_4",
+   "i": 448
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "The Pools of Terror"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Yugul, Reflection of Terror"
+    }
+   ],
+   "tips": [],
+   "i": 449
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "portal",
+     "v": "Портал: используй"
+    }
+   ],
+   "tips": [],
+   "i": 450
+  },
+  {
+   "act": 8,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Reflection of Terror"
+    }
+   ],
+   "tips": [],
+   "i": 451
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ Highgate",
+     "id": "2_9_town"
+    }
+   ],
+   "tips": [],
+   "target": "2_9_town",
+   "i": 452
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Descent",
+     "id": "2_9_2"
+    }
+   ],
+   "tips": [],
+   "target": "2_9_2",
+   "i": 453
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Vastiri Desert",
+     "id": "2_9_3"
+    }
+   ],
+   "tips": [],
+   "target": "2_9_3",
+   "i": 454
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "→"
+     }
+    ]
+   ],
+   "i": 455
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 456
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and take ",
+     "ru": "Найди и возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "The Storm Blade"
+    }
+   ],
+   "tips": [],
+   "i": 457
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Foothills",
+     "id": "2_9_5"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↖"
+     }
+    ]
+   ],
+   "target": "2_9_5",
+   "i": 458
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     },
+     {
+      "t": "text",
+      "v": " until you find the cliff",
+      "ru": " пока не найдёшь обрыв"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↖"
+     }
+    ]
+   ],
+   "i": 459
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Boiling Lake",
+     "id": "2_9_6"
+    }
+   ],
+   "tips": [],
+   "target": "2_9_6",
+   "i": 460
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and Kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "The Basilisk"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Basilisk Acid"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     },
+     {
+      "t": "text",
+      "v": " look for petrified soldiers",
+      "ru": " ищи окаменевших солдат"
+     }
+    ]
+   ],
+   "i": 461
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 462
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Highgate"
+    }
+   ],
+   "tips": [],
+   "target": "2_9_town",
+   "i": 463
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Talk to ",
+     "ru": "Поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Sin"
+    }
+   ],
+   "tips": [],
+   "i": 464
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Storm Blade"
+    }
+   ],
+   "tips": [],
+   "i": 465
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Queen of the Sands"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Bottled Storm"
+    }
+   ],
+   "tips": [],
+   "i": 466
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Vastiri Desert",
+     "id": "2_9_3"
+    }
+   ],
+   "tips": [],
+   "target": "2_9_3",
+   "i": 467
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Oasis",
+     "id": "2_9_4"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ]
+   ],
+   "target": "2_9_4",
+   "i": 468
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "The Sand Pit"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Shakari, Queen of the Sands"
+    }
+   ],
+   "tips": [],
+   "i": 469
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Highgate"
+    }
+   ],
+   "tips": [],
+   "target": "2_9_town",
+   "i": 470
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Queen of the Sands"
+    }
+   ],
+   "tips": [],
+   "i": 471
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Foothills",
+     "id": "2_9_5"
+    }
+   ],
+   "tips": [],
+   "target": "2_9_5",
+   "i": 472
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Tunnel",
+     "id": "2_9_7"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↖"
+     }
+    ]
+   ],
+   "target": "2_9_7",
+   "i": 473
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Before ",
+     "ru": "Перед "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint"
+    },
+    {
+     "t": "text",
+     "v": ", complete ",
+     "ru": ", пройди "
+    },
+    {
+     "t": "trial",
+     "v": "Испытание Восхождения (Trial)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Look for the hidden switch halfway to ",
+      "ru": "Ищи скрытый рычаг на полпути к "
+     },
+     {
+      "t": "generic",
+      "v": "Trial of Ascendancy Plaque"
+     },
+     {
+      "t": "text",
+      "v": " in the corner opposite the entrance to access ",
+      "ru": " в углу напротив входа, чтобы открыть "
+     },
+     {
+      "t": "generic",
+      "v": "Hidden Gem: Transfigured"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 474
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 475
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Quarry",
+     "id": "2_9_8"
+    }
+   ],
+   "tips": [],
+   "target": "2_9_8",
+   "i": 476
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↖"
+     }
+    ]
+   ],
+   "i": 477
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 478
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Shrine of the Winds"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Garukhan, Queen of the Winds"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Sekhema Feather"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "dir",
+      "v": "↗"
+     },
+     {
+      "t": "text",
+      "v": " or ",
+      "ru": " или "
+     },
+     {
+      "t": "dir",
+      "v": "↙"
+     }
+    ]
+   ],
+   "i": 479
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Highgate"
+    }
+   ],
+   "tips": [],
+   "target": "2_9_town",
+   "i": 480
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "The Ruler of Highgate"
+    }
+   ],
+   "tips": [],
+   "i": 481
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Quarry",
+     "id": "2_9_8"
+    }
+   ],
+   "tips": [],
+   "target": "2_9_8",
+   "i": 482
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Refinery",
+     "id": "2_9_9"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "dir",
+      "v": "↖"
+     },
+     {
+      "t": "text",
+      "v": " or ",
+      "ru": " или "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ]
+   ],
+   "target": "2_9_9",
+   "i": 483
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Look for a sewer grate leading to ",
+      "ru": "Ищи решётку канализации, ведущую в "
+     },
+     {
+      "t": "arena",
+      "v": "Refinery Tunnels"
+     },
+     {
+      "t": "text",
+      "v": ", it is attached to the cart tracks",
+      "ru": ", она у рельсов вагонеток"
+     }
+    ]
+   ],
+   "i": 484
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "General Adus"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "Trarthan Powder"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     },
+     {
+      "t": "text",
+      "v": " follow cart tracks",
+      "ru": " иди по рельсам вагонеток"
+     }
+    ]
+   ],
+   "i": 485
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Highgate"
+    }
+   ],
+   "tips": [],
+   "target": "2_9_town",
+   "i": 486
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Quarry",
+     "id": "2_9_8"
+    }
+   ],
+   "tips": [],
+   "target": "2_9_8",
+   "i": 487
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Talk to ",
+     "ru": "Поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Sin"
+    }
+   ],
+   "tips": [],
+   "i": 488
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Belly of the Beast",
+     "id": "2_9_10_1"
+    }
+   ],
+   "tips": [],
+   "target": "2_9_10_1",
+   "i": 489
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Rotting Core",
+     "id": "2_9_10_2"
+    }
+   ],
+   "tips": [],
+   "target": "2_9_10_2",
+   "i": 490
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "The Black Core"
+    }
+   ],
+   "tips": [],
+   "i": 491
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Talk to ",
+     "ru": "Поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Sin"
+    }
+   ],
+   "tips": [],
+   "i": 492
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Doedre's Despair"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Doedre, Darksoul"
+    }
+   ],
+   "tips": [],
+   "i": 493
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Maligaro's Misery"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Maligaro, The Broken"
+    }
+   ],
+   "tips": [],
+   "i": 494
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Shavronne's Sorrow"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Shavronne, Unbound"
+    }
+   ],
+   "tips": [],
+   "i": 495
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Talk to ",
+     "ru": "Поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Sin"
+    },
+    {
+     "t": "text",
+     "v": " ➞ ",
+     "ru": " ➞ "
+    },
+    {
+     "t": "arena",
+     "v": "The Black Heart"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "The Depraved Trinity"
+    }
+   ],
+   "tips": [],
+   "i": 496
+  },
+  {
+   "act": 9,
+   "segments": [
+    {
+     "t": "portal",
+     "v": "Портал: используй"
+    }
+   ],
+   "tips": [],
+   "i": 497
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ Oriath Docks",
+     "id": "2_10_town"
+    }
+   ],
+   "tips": [],
+   "target": "2_10_town",
+   "i": 498
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Cathedral Rooftop",
+     "id": "2_10_1"
+    }
+   ],
+   "tips": [],
+   "target": "2_10_1",
+   "i": 499
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Cathedral Apex"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Plaguewing"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↑"
+     }
+    ]
+   ],
+   "i": 500
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Ravaged Square",
+     "id": "2_10_2"
+    }
+   ],
+   "tips": [],
+   "target": "2_10_2",
+   "i": 501
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Place ",
+     "ru": "Поставь "
+    },
+    {
+     "t": "portal",
+     "v": "Портал: поставь"
+    },
+    {
+     "t": "text",
+     "v": " in the plaza",
+     "ru": " на площади"
+    }
+   ],
+   "tips": [],
+   "i": 502
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Control Blocks",
+     "id": "2_10_7"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↓"
+     }
+    ]
+   ],
+   "target": "2_10_7",
+   "i": 503
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ Oriath Docks",
+     "id": "2_10_town"
+    }
+   ],
+   "tips": [],
+   "target": "2_10_town",
+   "i": 504
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Safe Passage"
+    }
+   ],
+   "tips": [],
+   "i": 505
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Take ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "portal",
+     "v": "Портал: используй"
+    }
+   ],
+   "tips": [],
+   "i": 506
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "waypoint",
+     "v": "Waypoint (активируй)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ]
+   ],
+   "i": 507
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Ossuary",
+     "id": "2_10_9"
+    }
+   ],
+   "tips": [],
+   "target": "2_10_9",
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 508
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 509
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Complete ",
+     "ru": "Пройди "
+    },
+    {
+     "t": "trial",
+     "v": "Испытание Восхождения (Trial)"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Interact with the switch just before the zig-zagging walls, go to the opposite side to access ",
+      "ru": "Нажми рычаг перед зигзагообразными стенами и иди на другую сторону, чтобы открыть "
+     },
+     {
+      "t": "generic",
+      "v": "Hidden Gem: Facetor's Lens"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 510
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Oriath Docks"
+    }
+   ],
+   "tips": [],
+   "target": "2_10_town",
+   "when": [
+    {
+     "flag": "LEAGUE_START",
+     "is": true
+    }
+   ],
+   "i": 511
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Control Blocks",
+     "id": "2_10_7"
+    }
+   ],
+   "tips": [],
+   "target": "2_10_7",
+   "i": 512
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Find and kill ",
+     "ru": "Найди и убей "
+    },
+    {
+     "t": "kill",
+     "v": "Vilenta"
+    }
+   ],
+   "tips": [],
+   "i": 513
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Oriath Docks"
+    }
+   ],
+   "tips": [],
+   "target": "2_10_town",
+   "i": 514
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Vilenta's Vengeance"
+    }
+   ],
+   "tips": [],
+   "i": 515
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ Aspirants' Plaza",
+     "id": "Labyrinth_Airlock"
+    }
+   ],
+   "tips": [],
+   "target": "Labyrinth_Airlock",
+   "i": 516
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "trial",
+     "v": "Лабиринт (merciless)"
+    }
+   ],
+   "tips": [],
+   "i": 517
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 518
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Ravaged Square",
+     "id": "2_10_2"
+    }
+   ],
+   "tips": [],
+   "target": "2_10_2",
+   "i": 519
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Torched Courts",
+     "id": "2_10_3"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↘"
+     }
+    ]
+   ],
+   "target": "2_10_3",
+   "i": 520
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Desecrated Chambers",
+     "id": "2_10_4"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Loop around clockwise",
+      "ru": "Обойди по часовой стрелке"
+     }
+    ]
+   ],
+   "target": "2_10_4",
+   "i": 521
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 522
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Sanctum of Innocence"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Avarius, Reassembled"
+    },
+    {
+     "t": "text",
+     "v": ", take ",
+     "ru": ", возьми "
+    },
+    {
+     "t": "quest_text",
+     "v": "The Staff of Purity"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↖"
+     },
+     {
+      "t": "text",
+      "v": " counter-clockwise spiral",
+      "ru": " спираль против часовой стрелки"
+     }
+    ]
+   ],
+   "i": 523
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "logout",
+     "v": "Logout ➞ Oriath Docks"
+    }
+   ],
+   "tips": [],
+   "target": "2_10_town",
+   "i": 524
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Talk to ",
+     "ru": "Поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Bannon"
+    }
+   ],
+   "tips": [],
+   "i": 525
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "Death and Rebirth"
+    }
+   ],
+   "tips": [],
+   "i": 526
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "waypoint",
+     "v": "Waypoint ➞ The Ravaged Square",
+     "id": "2_10_2"
+    }
+   ],
+   "tips": [],
+   "target": "2_10_2",
+   "i": 527
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Talk to ",
+     "ru": "Поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Innocence"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Go ",
+      "ru": "Иди "
+     },
+     {
+      "t": "dir",
+      "v": "↗"
+     }
+    ]
+   ],
+   "i": 528
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Canals",
+     "id": "2_10_5"
+    }
+   ],
+   "tips": [],
+   "target": "2_10_5",
+   "i": 529
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "The Feeding Trough",
+     "id": "2_10_6"
+    }
+   ],
+   "tips": [],
+   "target": "2_10_6",
+   "i": 530
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 531
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Talk to ",
+     "ru": "Поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Sin"
+    }
+   ],
+   "tips": [],
+   "i": 532
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "arena",
+     "v": "Altar of Hunger"
+    },
+    {
+     "t": "text",
+     "v": ", kill ",
+     "ru": ", убей "
+    },
+    {
+     "t": "kill",
+     "v": "Kitava, the Insatiable"
+    }
+   ],
+   "tips": [],
+   "i": 533
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Talk to ",
+     "ru": "Поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Sin"
+    },
+    {
+     "t": "text",
+     "v": " ➞ ",
+     "ru": " ➞ "
+    },
+    {
+     "t": "area",
+     "v": "Oriath Docks",
+     "id": "2_10_town"
+    }
+   ],
+   "tips": [],
+   "target": "2_10_town",
+   "i": 534
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Talk to ",
+     "ru": "Поговори с "
+    },
+    {
+     "t": "generic",
+     "v": "Lilly Roth"
+    },
+    {
+     "t": "text",
+     "v": ", Set Sail from Oriath",
+     "ru": ", отплыви из Ориата"
+    }
+   ],
+   "tips": [],
+   "i": 535
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "➞ ",
+     "ru": "➞ "
+    },
+    {
+     "t": "area",
+     "v": "Karui Shores",
+     "id": "2_11_endgame_town"
+    }
+   ],
+   "tips": [],
+   "target": "2_11_endgame_town",
+   "i": 536
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Get ",
+     "ru": "Возьми "
+    },
+    {
+     "t": "generic",
+     "v": "рецепт крафта"
+    }
+   ],
+   "tips": [],
+   "i": 537
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "An End to Hunger"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Type ",
+      "ru": "Напиши "
+     },
+     {
+      "t": "generic",
+      "v": "/passives"
+     },
+     {
+      "t": "text",
+      "v": " in chat to confirm that you have all 24 passives from quests",
+      "ru": " в чат, чтобы проверить, что взяты все 24 пассивки за квесты"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": true
+    }
+   ],
+   "i": 538
+  },
+  {
+   "act": 10,
+   "segments": [
+    {
+     "t": "text",
+     "v": "Hand in ",
+     "ru": "Сдай квест "
+    },
+    {
+     "t": "quest",
+     "v": "An End to Hunger"
+    }
+   ],
+   "tips": [
+    [
+     {
+      "t": "text",
+      "v": "Type ",
+      "ru": "Напиши "
+     },
+     {
+      "t": "generic",
+      "v": "/passives"
+     },
+     {
+      "t": "text",
+      "v": " in chat to confirm that you have all 23 passives from quests",
+      "ru": " в чат, чтобы проверить, что взяты все 23 пассивки за квесты"
+     }
+    ]
+   ],
+   "when": [
+    {
+     "flag": "BANDIT_KILL",
+     "is": false
+    }
+   ],
+   "i": 539
+  }
+ ]
+}

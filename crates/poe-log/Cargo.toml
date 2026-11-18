@@ -1,0 +1,8 @@
+[package]
+name = "poe-log"
+version = "0.1.0"
+edition = "2021"
+description = "Read-only parser and tailer for Path of Exile Client.txt (no game memory access)"
+license = "MIT"
+
+[dependencies]
