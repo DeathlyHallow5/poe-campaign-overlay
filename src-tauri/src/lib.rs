@@ -2,7 +2,8 @@
 //!
 //! * tails Path of Exile's Client.txt (read-only) and emits area / level events
 //! * keeps a transparent always-on-top window that ignores mouse clicks
-//! * global hotkeys: Alt+F1 show/hide, Alt+F2 settings, Alt+PgDn / Alt+PgUp steps
+//! * global hotkeys (configurable): Ctrl+Shift+F1 show/hide, Ctrl+Shift+F2 settings,
+//!   Ctrl+Shift+PgDn / Ctrl+Shift+PgUp steps
 
 use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::{Arc, Mutex};
@@ -10,9 +11,63 @@ use std::thread;
 use std::time::Duration;
 
 use poe_log::{candidate_log_paths, parse_line, LogEvent, Tailer};
-use serde::Serialize;
+use serde::{Deserialize, Serialize};
 use tauri::{AppHandle, Emitter, Manager, State, WebviewWindow};
-use tauri_plugin_global_shortcut::{Code, GlobalShortcutExt, Modifiers, Shortcut, ShortcutState};
+use tauri_plugin_global_shortcut::{GlobalShortcutExt, Shortcut, ShortcutState};
+
+#[derive(Default)]
+struct HotkeyState {
+    bound: Mutex<Vec<(Shortcut, &'static str)>>,
+}
+
+#[derive(Deserialize)]
+struct HotkeyConfig {
+    toggle: String,
+    edit: String,
+    next: String,
+    prev: String,
+}
+
+const DEFAULT_HOTKEYS: [(&str, &str); 4] = [
+    ("Ctrl+Shift+F1", "toggle"),
+    ("Ctrl+Shift+F2", "edit"),
+    ("Ctrl+Shift+PageDown", "next"),
+    ("Ctrl+Shift+PageUp", "prev"),
+];
+
+/// Replace all global hotkeys. Returns human readable errors (empty = all ok).
+fn bind_hotkeys(app: &AppHandle, wanted: &[(String, &'static str)]) -> Vec<String> {
+    let gs = app.global_shortcut();
+    let state = app.state::<HotkeyState>();
+    let mut bound = state.bound.lock().unwrap();
+    for (s, _) in bound.drain(..) {
+        let _ = gs.unregister(s);
+    }
+    let mut errors = Vec::new();
+    for (text, action) in wanted {
+        match text.trim().parse::<Shortcut>() {
+            Ok(sc) => match gs.register(sc) {
+                Ok(()) => bound.push((sc, *action)),
+                Err(e) => errors.push(format!("{text}: занято другой программой ({e})")),
+            },
+            Err(e) => errors.push(format!("{text}: не понял сочетание ({e})")),
+        }
+    }
+    errors
+}
+
+#[tauri::command]
+fn set_hotkeys(app: AppHandle, keys: HotkeyConfig) -> Vec<String> {
+    bind_hotkeys(
+        &app,
+        &[(keys.toggle, "toggle"), (keys.edit, "edit"), (keys.next, "next"), (keys.prev, "prev")],
+    )
+}
+
+#[tauri::command]
+fn quit_app(app: AppHandle) {
+    app.exit(0);
+}
 
 #[derive(Default)]
 struct WatchState {
@@ -133,45 +188,66 @@ fn set_click_through(window: WebviewWindow, enabled: bool) -> Result<(), String>
 pub fn run() {
     tauri::Builder::default()
         .manage(WatchState::default())
-        .invoke_handler(tauri::generate_handler![detect_log_paths, start_watcher, set_click_through])
+        .manage(HotkeyState::default())
+        .invoke_handler(tauri::generate_handler![
+            detect_log_paths,
+            start_watcher,
+            set_click_through,
+            set_hotkeys,
+            quit_app
+        ])
         .setup(|app| {
-            let toggle = Shortcut::new(Some(Modifiers::ALT), Code::F1);
-            let edit = Shortcut::new(Some(Modifiers::ALT), Code::F2);
-            let next = Shortcut::new(Some(Modifiers::ALT), Code::PageDown);
-            let prev = Shortcut::new(Some(Modifiers::ALT), Code::PageUp);
-
             app.handle().plugin(
                 tauri_plugin_global_shortcut::Builder::new()
                     .with_handler(move |app, shortcut, event| {
                         if event.state() != ShortcutState::Pressed {
                             return;
                         }
-                        if shortcut == &toggle {
-                            if let Some(w) = app.get_webview_window("main") {
-                                if w.is_visible().unwrap_or(true) {
-                                    let _ = w.hide();
-                                } else {
-                                    let _ = w.show();
+                        let action = {
+                            let state = app.state::<HotkeyState>();
+                            let bound = state.bound.lock().unwrap();
+                            bound.iter().find(|(s, _)| s == shortcut).map(|(_, a)| *a)
+                        };
+                        match action {
+                            Some("toggle") => {
+                                if let Some(w) = app.get_webview_window("main") {
+                                    if w.is_visible().unwrap_or(true) {
+                                        let _ = w.hide();
+                                    } else {
+                                        let _ = w.show();
+                                    }
                                 }
                             }
-                        } else if shortcut == &edit {
-                            let _ = app.emit("hotkey", "edit");
-                        } else if shortcut == &next {
-                            let _ = app.emit("hotkey", "next");
-                        } else if shortcut == &prev {
-                            let _ = app.emit("hotkey", "prev");
+                            Some(a) => {
+                                let _ = app.emit("hotkey", a);
+                            }
+                            None => {}
                         }
                     })
                     .build(),
             )?;
-            let gs = app.global_shortcut();
-            for s in [toggle, edit, next, prev] {
-                if let Err(e) = gs.register(s) {
-                    eprintln!("hotkey {s:?} not registered: {e}");
-                }
+            let defaults: Vec<(String, &'static str)> =
+                DEFAULT_HOTKEYS.iter().map(|(k, a)| (k.to_string(), *a)).collect();
+            for e in bind_hotkeys(app.handle(), &defaults) {
+                eprintln!("hotkey: {e}");
             }
             Ok(())
         })
         .run(tauri::generate_context!())
         .expect("error while running PoE Campaign Overlay");
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn default_hotkeys_parse() {
+        for (k, _) in DEFAULT_HOTKEYS {
+            assert!(k.parse::<Shortcut>().is_ok(), "{k}");
+        }
+        assert!("Alt+F1".parse::<Shortcut>().is_ok());
+        assert!("Ctrl+Shift+H".parse::<Shortcut>().is_ok());
+        assert!("Ctrl+Banana".parse::<Shortcut>().is_err());
+    }
 }

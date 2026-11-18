@@ -7,6 +7,39 @@ import {
   advanceOnArea, positionOf, segmentText, visibleSteps,
 } from "./route";
 
+interface Hotkeys { toggle: string; edit: string; next: string; prev: string }
+
+const DEFAULT_KEYS: Hotkeys = {
+  toggle: "Ctrl+Shift+F1",
+  edit: "Ctrl+Shift+F2",
+  next: "Ctrl+Shift+PageDown",
+  prev: "Ctrl+Shift+PageUp",
+};
+
+const KEY_LABELS: Record<keyof Hotkeys, string> = {
+  toggle: "Показать / скрыть",
+  edit: "Настройки",
+  next: "Следующий шаг",
+  prev: "Предыдущий шаг",
+};
+
+/** Turn a keydown into "Ctrl+Shift+F1" style text understood by the backend. */
+function comboFromEvent(e: React.KeyboardEvent): string | null {
+  const code = e.code;
+  if (/^(Control|Shift|Alt|Meta)(Left|Right)$/.test(code)) return null;
+  let key = code;
+  if (code.startsWith("Key")) key = code.slice(3);
+  else if (code.startsWith("Digit")) key = code.slice(5);
+  else if (code.startsWith("Numpad")) key = "Num" + code.slice(6);
+  const parts: string[] = [];
+  if (e.ctrlKey) parts.push("Ctrl");
+  if (e.shiftKey) parts.push("Shift");
+  if (e.altKey) parts.push("Alt");
+  if (parts.length === 0 && !/^F\d+$/.test(key)) return null; // plain letters would break typing in game
+  parts.push(key);
+  return parts.join("+");
+}
+
 interface Settings {
   leagueStart: boolean;
   bandit: Bandit;
@@ -16,6 +49,7 @@ interface Settings {
   scale: number;
   showNext: number;
   logPath: string;
+  keys: Hotkeys;
 }
 
 const DEFAULTS: Settings = {
@@ -27,6 +61,7 @@ const DEFAULTS: Settings = {
   scale: 1,
   showNext: 2,
   logPath: "",
+  keys: DEFAULT_KEYS,
 };
 
 function load<T>(key: string, fallback: T): T {
@@ -40,7 +75,7 @@ function load<T>(key: string, fallback: T): T {
 
 const IS_TAURI = "__TAURI_INTERNALS__" in window;
 const NORMAL_SIZE = new LogicalSize(460, 300);
-const EDIT_SIZE = new LogicalSize(460, 640);
+const EDIT_SIZE = new LogicalSize(460, 800);
 
 function Seg({ s, lang }: { s: Segment; lang: "ru" | "en" }) {
   return <span className={`seg seg-${s.t}`}>{segmentText(s, lang)}</span>;
@@ -71,6 +106,14 @@ export default function App() {
   const [edit, setEdit] = useState<boolean>(false);
   const [status, setStatus] = useState<string>("Лог не подключён");
   const [candidates, setCandidates] = useState<string[]>([]);
+  const [keyErrors, setKeyErrors] = useState<string[]>([]);
+  const [draftKeys, setDraftKeys] = useState<Hotkeys>(() => load("pco.settings", DEFAULTS).keys ?? DEFAULT_KEYS);
+
+  const applyKeys = useCallback(async (keys: Hotkeys) => {
+    if (!IS_TAURI) return;
+    const errs = await invoke<string[]>("set_hotkeys", { keys });
+    setKeyErrors(errs);
+  }, []);
 
   const visible = useMemo(() => visibleSteps(ROUTE.steps, settings), [settings.leagueStart, settings.bandit, settings.library]);
   const pos = Math.min(positionOf(visible, savedI), visible.length);
@@ -117,6 +160,11 @@ export default function App() {
     setCandidates(found);
     if (found.length === 0) setStatus("Client.txt не найден автоматически — укажи путь вручную");
     return found;
+  }, []);
+
+  useEffect(() => {
+    applyKeys({ ...DEFAULT_KEYS, ...settings.keys });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {
@@ -193,7 +241,11 @@ export default function App() {
         <div className="step current">🎉 Кампания пройдена! Добро пожаловать в карты.</div>
       )}
 
-      {!edit && <div className="hint">Alt+PgDn/PgUp — шаг · Alt+F2 — настройки · Alt+F1 — скрыть</div>}
+      {!edit && (
+        <div className="hint">
+          {settings.keys.next}/{settings.keys.prev.split("+").pop()} — шаг · {settings.keys.edit} — настройки · {settings.keys.toggle} — скрыть
+        </div>
+      )}
 
       {edit && (
         <div className="settings">
@@ -267,8 +319,27 @@ export default function App() {
             <button onClick={() => { if (confirm("Начать маршрут заново?")) setPos(0); }}>Сброс</button>
           </div>
 
+          <div className="row title">⌨️ Горячие клавиши (кликни в поле и нажми сочетание)</div>
+          {(Object.keys(KEY_LABELS) as (keyof Hotkeys)[]).map((k) => (
+            <div className="row" key={k}>
+              <span className="key-label">{KEY_LABELS[k]}</span>
+              <input className="key-input" readOnly value={draftKeys[k]}
+                onKeyDown={(e) => {
+                  e.preventDefault();
+                  const c = comboFromEvent(e);
+                  if (c) setDraftKeys((d) => ({ ...d, [k]: c }));
+                }} />
+            </div>
+          ))}
           <div className="row">
-            <button className="primary" onClick={() => setEdit(false)}>Готово (Alt+F2)</button>
+            <button onClick={async () => { update({ keys: draftKeys }); await applyKeys(draftKeys); }}>Применить клавиши</button>
+            <button onClick={async () => { setDraftKeys(DEFAULT_KEYS); update({ keys: DEFAULT_KEYS }); await applyKeys(DEFAULT_KEYS); }}>По умолчанию</button>
+          </div>
+          {keyErrors.map((e) => <div className="status error" key={e}>⚠️ {e}</div>)}
+
+          <div className="row">
+            <button className="primary" onClick={() => setEdit(false)}>Готово ({settings.keys.edit})</button>
+            <button onClick={() => invoke("quit_app")}>Выход</button>
           </div>
           <div className="credits">
             Маршрут: exile-leveling © HeartofPhos (MIT). Только чтение Client.txt — память игры не читается.
