@@ -32,6 +32,31 @@ describe("auto advance", () => {
     expect(vis[pos - 1].target).toBe(act3.target);
     expect(vis[pos - 1].act).toBe(3);
   });
+  const idx = (target: string, from = 0) => vis.findIndex((s, k) => k >= from && s.target === target);
+
+  it("town visit to sell does not skip zones of the route", () => {
+    const coast = idx("1_1_2");
+    // standing after "-> The Coast": next travel step is not the town
+    expect(advanceOnArea(vis, coast + 1, "1_1_town")).toBe(coast + 1);
+  });
+  it("town completes the step when it is the next travel step", () => {
+    const k = idx("1_1_town", 5);
+    const prevTarget = vis.slice(0, k).map((s, j) => (s.target ? j : -1)).filter((j) => j >= 0).pop()!;
+    expect(advanceOnArea(vis, prevTarget + 1, "1_1_town")).toBe(k + 1);
+  });
+  it("re-syncs backwards when the player is behind in the same act", () => {
+    const mud = idx("1_1_3");
+    const far = idx("1_1_8"); // Prisoner's Gate
+    expect(advanceOnArea(vis, far + 1, "1_1_3")).toBe(mud + 1);
+  });
+  it("does not rewind into a previous act", () => {
+    const act2 = vis.findIndex((s) => s.act === 2) + 3;
+    expect(advanceOnArea(vis, act2, "1_1_3")).toBe(act2);
+  });
+  it("re-entering the same zone keeps position", () => {
+    const mud = idx("1_1_3");
+    expect(advanceOnArea(vis, mud + 1, "1_1_3")).toBe(mud + 1);
+  });
   it("position survives option changes", () => {
     const savedI = vis[30].i;
     const other = visibleSteps(ROUTE.steps, { ...opts, leagueStart: false });
