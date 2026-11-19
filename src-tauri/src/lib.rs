@@ -10,7 +10,7 @@ use std::sync::{Arc, Mutex};
 use std::thread;
 use std::time::Duration;
 
-use poe_log::{candidate_log_paths, parse_line, LogEvent, Tailer};
+use poe_log::{candidate_log_paths, line_time, parse_line, LogEvent, Tailer};
 use serde::{Deserialize, Serialize};
 use tauri::{AppHandle, Emitter, Manager, State, WebviewWindow};
 use tauri_plugin_global_shortcut::{GlobalShortcutExt, Shortcut, ShortcutState};
@@ -134,6 +134,9 @@ fn start_watcher(app: AppHandle, state: State<WatchState>, path: String) -> Resu
             None => {}
         }
     }
+    if let Some(t) = initial.iter().rev().find_map(|l| line_time(l)) {
+        let _ = app.emit("poe-log-time", t.to_string());
+    }
     if let Some(e) = last_level {
         emit_event(&app, e, true);
     }
@@ -146,7 +149,13 @@ fn start_watcher(app: AppHandle, state: State<WatchState>, path: String) -> Resu
         while !stop.load(Ordering::Relaxed) {
             match tailer.poll() {
                 Ok(lines) => {
+                    if errors > 0 {
+                        let _ = app.emit("poe-watch-ok", ());
+                    }
                     errors = 0;
+                    if let Some(t) = lines.iter().rev().find_map(|l| line_time(l)) {
+                        let _ = app.emit("poe-log-time", t.to_string());
+                    }
                     for line in lines {
                         if let Some(ev) = parse_line(&line) {
                             emit_event(&app, ev, false);
@@ -160,7 +169,7 @@ fn start_watcher(app: AppHandle, state: State<WatchState>, path: String) -> Resu
                     }
                 }
             }
-            thread::sleep(Duration::from_millis(300));
+            thread::sleep(Duration::from_millis(100));
         }
     });
     Ok(path)

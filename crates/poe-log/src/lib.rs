@@ -21,6 +21,16 @@ pub fn parse_line(line: &str) -> Option<LogEvent> {
     parse_area(line).or_else(|| parse_level_up(line))
 }
 
+/// `2026/11/18 18:14:31 ...` → `"18:14:31"` (game's local clock), if present.
+pub fn line_time(line: &str) -> Option<&str> {
+    let b = line.as_bytes();
+    if b.len() >= 19 && b[4] == b'/' && b[7] == b'/' && b[10] == b' ' && b[13] == b':' && b[16] == b':' {
+        line.get(11..19)
+    } else {
+        None
+    }
+}
+
 fn parse_area(line: &str) -> Option<LogEvent> {
     const KEY: &str = "Generating level ";
     let start = line.find(KEY)? + KEY.len();
@@ -76,8 +86,13 @@ fn parse_level_up(line: &str) -> Option<LogEvent> {
 }
 
 /// Follows a growing text file, like `tail -f`.
+///
+/// The file stays open and every poll simply reads until EOF. We deliberately do
+/// not trust the file size from directory metadata: on Windows it can lag behind
+/// while another process (the game) keeps the file open for writing.
 pub struct Tailer {
     path: PathBuf,
+    file: Option<File>,
     pos: u64,
     partial: Vec<u8>,
 }
@@ -87,9 +102,11 @@ impl Tailer {
     /// (so the caller can learn the current zone/level on startup).
     pub fn open(path: impl AsRef<Path>, backfill: u64) -> io::Result<(Self, Vec<String>)> {
         let path = path.as_ref().to_path_buf();
-        let len = std::fs::metadata(&path)?.len();
+        let mut f = File::open(&path)?;
+        let len = f.seek(SeekFrom::End(0))?;
         let start = len.saturating_sub(backfill);
-        let mut t = Tailer { path, pos: start, partial: Vec::new() };
+        f.seek(SeekFrom::Start(start))?;
+        let mut t = Tailer { path, file: Some(f), pos: start, partial: Vec::new() };
         let mut lines = t.poll()?;
         if start > 0 && !lines.is_empty() {
             lines.remove(0); // first line is probably cut in half
@@ -99,19 +116,35 @@ impl Tailer {
 
     /// Return complete new lines written since the last call.
     pub fn poll(&mut self) -> io::Result<Vec<String>> {
-        let len = std::fs::metadata(&self.path)?.len();
-        if len < self.pos {
-            // file was truncated / recreated
-            self.pos = 0;
-            self.partial.clear();
-        }
-        if len == self.pos {
+        let mut file = match self.file.take() {
+            Some(f) => f,
+            None => {
+                let mut f = File::open(&self.path)?;
+                f.seek(SeekFrom::Start(self.pos))?;
+                f
+            }
+        };
+        let mut buf = Vec::new();
+        // on error the handle is dropped and reopened on the next poll
+        file.read_to_end(&mut buf)?;
+        self.file = Some(file);
+        if buf.is_empty() {
+            // Nothing new: check whether the file was truncated or recreated.
+            match std::fs::metadata(&self.path) {
+                Ok(m) if m.len() < self.pos => {
+                    self.pos = 0;
+                    self.partial.clear();
+                    self.file = None;
+                    return self.poll();
+                }
+                Ok(_) => {}
+                Err(e) => {
+                    self.file = None;
+                    return Err(e);
+                }
+            }
             return Ok(Vec::new());
         }
-        let mut f = File::open(&self.path)?;
-        f.seek(SeekFrom::Start(self.pos))?;
-        let mut buf = Vec::with_capacity((len - self.pos) as usize);
-        f.take(len - self.pos).read_to_end(&mut buf)?;
         self.pos += buf.len() as u64;
         self.partial.extend_from_slice(&buf);
         let mut out = Vec::new();
@@ -239,6 +272,31 @@ mod tests {
         // truncation
         std::fs::write(&p, "fresh\n").unwrap();
         assert_eq!(t.poll().unwrap(), vec!["fresh"]);
+        std::fs::remove_dir_all(&dir).ok();
+    }
+
+    #[test]
+    fn extracts_line_time() {
+        assert_eq!(line_time("2026/11/18 18:14:31 192533578 1186a803 [DEBUG Client 1] x"), Some("18:14:31"));
+        assert_eq!(line_time("garbage"), None);
+        assert_eq!(line_time("Привет, мир! это не время лога"), None);
+    }
+
+    #[test]
+    fn tailer_survives_missing_newline_then_many_polls() {
+        let dir = std::env::temp_dir().join(format!("poe-log-test2-{}", std::process::id()));
+        std::fs::create_dir_all(&dir).unwrap();
+        let p = dir.join("Client.txt");
+        std::fs::write(&p, "").unwrap();
+        let (mut t, init) = Tailer::open(&p, 1024).unwrap();
+        assert!(init.is_empty());
+        let mut f = std::fs::OpenOptions::new().append(true).open(&p).unwrap();
+        for i in 0..50 {
+            writeln!(f, "line {i}").unwrap();
+            assert_eq!(t.poll().unwrap(), vec![format!("line {i}")]);
+            assert!(t.poll().unwrap().is_empty());
+        }
+        drop(f);
         std::fs::remove_dir_all(&dir).ok();
     }
 

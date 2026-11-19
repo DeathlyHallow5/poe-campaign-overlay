@@ -46,19 +46,51 @@ export function positionOf(visible: Step[], savedI: number): number {
 /**
  * Decide the new position after the player entered `areaId`.
  * Steps that *lead into* an area are completed when we arrive there.
+ *
+ * Towns are ambiguous (players go there to sell, logout, use portals), so a town
+ * only completes the *next* travel step of the route. Normal zones are reliable:
+ * we look for them forward up to the end of the next act, and if the zone is
+ * behind us in the same act (we jumped too far, or the player went back), we
+ * re-sync to just after the latest step leading into it.
  */
-export function advanceOnArea(visible: Step[], pos: number, areaId: string, lookahead = 15): number {
-  for (let k = pos; k < Math.min(visible.length, pos + lookahead); k++) {
+export function advanceOnArea(visible: Step[], pos: number, areaId: string): number {
+  const area = AREAS[areaId];
+  if (!area || visible.length === 0) return pos;
+  pos = Math.max(0, Math.min(pos, visible.length));
+  const cur = visible[Math.min(pos, visible.length - 1)];
+
+  // already standing right after a step leading here (re-entry, zone reset)
+  if (pos > 0 && visible[pos - 1].target === areaId) return pos;
+
+  if (area.town) {
+    const k = nextTarget(visible, pos);
+    if (k !== -1 && visible[k].target === areaId) return k + 1;
+    // town of a later act: we clearly progressed (e.g. after a long run without overlay)
+    if (area.act > cur.act) {
+      const j = visible.findIndex((s, idx) => idx >= pos && s.target === areaId);
+      if (j !== -1) return j + 1;
+    }
+    return pos;
+  }
+
+  // forward: nearest match up to the end of the next act (any act if the zone is later)
+  const lastAct = Math.max(cur.act + 1, area.act);
+  for (let k = pos; k < visible.length && visible[k].act <= lastAct; k++) {
     if (visible[k].target === areaId) return k + 1;
   }
-  // Big jump forward only into a later act and never on towns (logout spam).
-  const area = AREAS[areaId];
-  const cur = visible[Math.min(pos, visible.length - 1)];
-  if (area && cur && !area.town && area.act > cur.act) {
-    const k = visible.findIndex((s, idx) => idx >= pos && s.target === areaId);
-    if (k !== -1) return k + 1;
+
+  // backward: only while we are still in the zone's own act
+  if (area.act === cur.act) {
+    for (let k = pos - 1; k >= 0 && visible[k].act === area.act; k--) {
+      if (visible[k].target === areaId) return k + 1;
+    }
   }
   return pos;
+}
+
+function nextTarget(visible: Step[], pos: number): number {
+  for (let k = pos; k < visible.length; k++) if (visible[k].target) return k;
+  return -1;
 }
 
 export function segmentText(s: Segment, lang: "ru" | "en"): string {

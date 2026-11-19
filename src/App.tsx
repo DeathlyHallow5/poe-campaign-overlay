@@ -105,6 +105,7 @@ export default function App() {
   const [char, setChar] = useState<{ name: string; cls: string; level: number } | null>(null);
   const [edit, setEdit] = useState<boolean>(false);
   const [status, setStatus] = useState<string>("Лог не подключён");
+  const [logTime, setLogTime] = useState<string>("");
   const [candidates, setCandidates] = useState<string[]>([]);
   const [keyErrors, setKeyErrors] = useState<string[]>([]);
   const [draftKeys, setDraftKeys] = useState<Hotkeys>(() => load("pco.settings", DEFAULTS).keys ?? DEFAULT_KEYS);
@@ -167,27 +168,24 @@ export default function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // ---- events from backend, then connect the log ----
+  // Listeners must be registered BEFORE start_watcher: it immediately emits the
+  // current zone/level from the log history, and events sent earlier are lost.
+  const startedRef = useRef(false);
   useEffect(() => {
-    (async () => {
-      if (settings.logPath && (await connect(settings.logPath))) return;
-      const found = await detect();
-      if (found.length > 0) await connect(found[0]);
-      else setEdit(true);
-    })();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  // ---- events from backend ----
-  useEffect(() => {
-    if (!IS_TAURI) return;
+    if (!IS_TAURI) {
+      setEdit(true);
+      return;
+    }
+    let cancelled = false;
     const un: Array<Promise<() => void>> = [];
     un.push(listen<{ areaId: string; areaLevel: number; replay: boolean }>("poe-area", (e) => {
       setZone({ id: e.payload.areaId, level: e.payload.areaLevel });
-      if (!e.payload.replay) {
-        const np = advanceOnArea(visRef.current, posRef.current, e.payload.areaId);
-        if (np !== posRef.current) setPos(np);
-      }
+      const np = advanceOnArea(visRef.current, posRef.current, e.payload.areaId);
+      if (np !== posRef.current) setPos(np);
     }));
+    un.push(listen<string>("poe-log-time", (e) => setLogTime(e.payload)));
+    un.push(listen("poe-watch-ok", () => setStatus("✅ Лог подключён")));
     un.push(listen<{ name: string; class: string; level: number }>("poe-level", (e) => {
       setChar({ name: e.payload.name, cls: e.payload.class, level: e.payload.level });
     }));
@@ -197,8 +195,20 @@ export default function App() {
       if (e.payload === "edit") setEdit((v) => !v);
     }));
     un.push(listen<string>("poe-watch-error", (e) => setStatus("⚠️ Ошибка чтения лога: " + e.payload)));
-    return () => { un.forEach((p) => p.then((f) => f())); };
-  }, [setPos]);
+    Promise.all(un).then(async () => {
+      if (cancelled || startedRef.current) return;
+      startedRef.current = true;
+      const saved = load("pco.settings", DEFAULTS).logPath;
+      if (saved && (await connect(saved))) return;
+      const found = await detect();
+      if (found.length > 0) await connect(found[0]);
+      else setEdit(true);
+    });
+    return () => {
+      cancelled = true;
+      un.forEach((p) => p.then((f) => f()));
+    };
+  }, [setPos, connect, detect]);
 
   // ---- edit mode: clickable + bigger; normal: click-through ----
   useEffect(() => {
@@ -264,6 +274,11 @@ export default function App() {
             <div className="row" key={c}><button className="link" onClick={() => connect(c)}>{c}</button></div>
           ))}
           <div className="status">{status}</div>
+          {logTime && (
+            <div className="status">
+              Последняя запись в логе: {logTime}{zone ? ` · зона ${AREAS[zone.id]?.name ?? zone.id}` : ""}
+            </div>
+          )}
 
           <div className="row">
             <label><input type="checkbox" checked={settings.leagueStart}
