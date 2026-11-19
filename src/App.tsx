@@ -73,6 +73,12 @@ function load<T>(key: string, fallback: T): T {
   }
 }
 
+const BRIDGE_TEXT: Record<string, string> = {
+  ok: "✅ плагин CampaignOverlayBridge передаёт данные",
+  stale: "⚠️ нет свежих данных — ExileApi закрыт или плагин выключен (работает Client.txt)",
+  missing: "⚠️ файл плагина не найден — установи CampaignOverlayBridge (работает Client.txt)",
+};
+
 const IS_TAURI = "__TAURI_INTERNALS__" in window;
 const NORMAL_SIZE = new LogicalSize(460, 300);
 const EDIT_SIZE = new LogicalSize(460, 800);
@@ -106,6 +112,8 @@ export default function App() {
   const [edit, setEdit] = useState<boolean>(false);
   const [status, setStatus] = useState<string>("Лог не подключён");
   const [logTime, setLogTime] = useState<string>("");
+  const [variant, setVariant] = useState<"log" | "exileapi">("log");
+  const [bridge, setBridge] = useState<string>("");
   const [candidates, setCandidates] = useState<string[]>([]);
   const [keyErrors, setKeyErrors] = useState<string[]>([]);
   const [draftKeys, setDraftKeys] = useState<Hotkeys>(() => load("pco.settings", DEFAULTS).keys ?? DEFAULT_KEYS);
@@ -186,6 +194,7 @@ export default function App() {
     }));
     un.push(listen<string>("poe-log-time", (e) => setLogTime(e.payload)));
     un.push(listen("poe-watch-ok", () => setStatus("✅ Лог подключён")));
+    un.push(listen<string>("poe-bridge-status", (e) => setBridge(e.payload)));
     un.push(listen<{ name: string; class: string; level: number }>("poe-level", (e) => {
       setChar({ name: e.payload.name, cls: e.payload.class, level: e.payload.level });
     }));
@@ -198,6 +207,9 @@ export default function App() {
     Promise.all(un).then(async () => {
       if (cancelled || startedRef.current) return;
       startedRef.current = true;
+      const v = await invoke<"log" | "exileapi">("build_variant").catch(() => "log" as const);
+      setVariant(v);
+      if (v === "exileapi") await invoke("start_bridge").catch((e) => setBridge("error: " + String(e)));
       const saved = load("pco.settings", DEFAULTS).logPath;
       if (saved && (await connect(saved))) return;
       const found = await detect();
@@ -239,6 +251,10 @@ export default function App() {
           {zone && <span className="lvl"> · зона {zone.level}</span>}
         </span>
         {char && <span className={`char ${diffClass}`}>ур. {char.level}</span>}
+        {variant === "exileapi" && (
+          <span className={bridge === "ok" ? "bridge on" : "bridge off"} data-tauri-drag-region
+            title={BRIDGE_TEXT[bridge] ?? ""}>⚡</span>
+        )}
         <span className="progress" data-tauri-drag-region>{actIndex}/{actSteps.length}</span>
       </div>
 
@@ -274,6 +290,11 @@ export default function App() {
             <div className="row" key={c}><button className="link" onClick={() => connect(c)}>{c}</button></div>
           ))}
           <div className="status">{status}</div>
+          {variant === "exileapi" && (
+            <div className={bridge === "ok" ? "status" : "status error"}>
+              ExileApi: {BRIDGE_TEXT[bridge] ?? (bridge || "ожидание…")}
+            </div>
+          )}
           {logTime && (
             <div className="status">
               Последняя запись в логе: {logTime}{zone ? ` · зона ${AREAS[zone.id]?.name ?? zone.id}` : ""}

@@ -175,6 +175,96 @@ fn start_watcher(app: AppHandle, state: State<WatchState>, path: String) -> Resu
     Ok(path)
 }
 
+#[tauri::command]
+fn build_variant() -> &'static str {
+    if cfg!(feature = "exileapi") {
+        "exileapi"
+    } else {
+        "log"
+    }
+}
+
+#[derive(Default)]
+struct BridgeWatch {
+    #[cfg_attr(not(feature = "exileapi"), allow(dead_code))]
+    stop: Mutex<Option<Arc<AtomicBool>>>,
+}
+
+/// ExileApi variant: follow the state file of the CampaignOverlayBridge plugin.
+/// Returns the file path. In the normal build this is an error.
+#[tauri::command]
+fn start_bridge(app: AppHandle, state: State<BridgeWatch>) -> Result<String, String> {
+    #[cfg(feature = "exileapi")]
+    {
+        bridge_watch::start(app, &state)
+    }
+    #[cfg(not(feature = "exileapi"))]
+    {
+        let _ = (app, state);
+        Err("эта сборка без поддержки ExileApi".into())
+    }
+}
+
+#[cfg(feature = "exileapi")]
+mod bridge_watch {
+    use super::*;
+    use poe_log::bridge::{default_bridge_path, diff_bridge, parse_bridge, BridgeChange, BridgeState};
+    use std::time::SystemTime;
+
+    /// ExileApi writes ~10 times per second; older data = plugin/ExileApi not running.
+    const STALE: Duration = Duration::from_secs(3);
+
+    pub fn start(app: AppHandle, state: &BridgeWatch) -> Result<String, String> {
+        let path = default_bridge_path().ok_or("нет переменной LOCALAPPDATA")?;
+        if let Some(old) = state.stop.lock().unwrap().take() {
+            old.store(true, Ordering::Relaxed);
+        }
+        let stop = Arc::new(AtomicBool::new(false));
+        *state.stop.lock().unwrap() = Some(stop.clone());
+        let shown = path.to_string_lossy().to_string();
+
+        thread::spawn(move || {
+            let mut last: Option<BridgeState> = None;
+            let mut status = "";
+            while !stop.load(Ordering::Relaxed) {
+                let fresh = std::fs::metadata(&path)
+                    .and_then(|m| m.modified())
+                    .map(|t| SystemTime::now().duration_since(t).unwrap_or_default() < STALE)
+                    .unwrap_or(false);
+                let new_status = if fresh { "ok" } else if path.exists() { "stale" } else { "missing" };
+                if new_status != status {
+                    status = new_status;
+                    let _ = app.emit("poe-bridge-status", status);
+                }
+                if fresh {
+                    if let Ok(text) = std::fs::read_to_string(&path) {
+                        let cur = parse_bridge(&text);
+                        let replay = last.is_none();
+                        for ch in diff_bridge(last.as_ref(), &cur) {
+                            let ev = match ch {
+                                BridgeChange::Area { area_id, area_level } => {
+                                    LogEvent::AreaGenerated { area_level, area_id }
+                                }
+                                BridgeChange::Level { name, level } => {
+                                    LogEvent::LevelUp { name, class: String::new(), level }
+                                }
+                            };
+                            emit_event(&app, ev, replay);
+                        }
+                        if cur.in_game {
+                            last = Some(cur);
+                        } else if let Some(l) = last.as_mut() {
+                            l.in_game = false;
+                        }
+                    }
+                }
+                thread::sleep(Duration::from_millis(100));
+            }
+        });
+        Ok(shown)
+    }
+}
+
 /// Accept the game folder, its `logs` folder, or the file itself.
 fn resolve_log_path(input: &str) -> String {
     let p = std::path::Path::new(input);
@@ -198,12 +288,15 @@ pub fn run() {
     tauri::Builder::default()
         .manage(WatchState::default())
         .manage(HotkeyState::default())
+        .manage(BridgeWatch::default())
         .invoke_handler(tauri::generate_handler![
             detect_log_paths,
             start_watcher,
             set_click_through,
             set_hotkeys,
-            quit_app
+            quit_app,
+            build_variant,
+            start_bridge
         ])
         .setup(|app| {
             app.handle().plugin(

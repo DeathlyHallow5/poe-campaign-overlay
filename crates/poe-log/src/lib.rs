@@ -2,6 +2,9 @@
 //!
 //! The game writes a plain text log. We only *read* it, the same way
 //! trade/leveling tools do. No game memory, no input automation.
+//! `bridge` only parses a text file written by an optional ExileApi plugin.
+
+pub mod bridge;
 
 use std::fs::File;
 use std::io::{self, Read, Seek, SeekFrom};
