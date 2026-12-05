@@ -1,5 +1,9 @@
 # PoE Campaign Overlay
 
+> **Статус: в разработке.** Подсказки по актам и автопереключение по зонам уже работают, остальное дорабатывается.
+> *Work in progress: an overlay for Path of Exile that tells you what to do next in the campaign
+> and switches steps automatically by reading the game log (no memory reading).*
+
 Оверлей поверх Path of Exile 1, который подсказывает, **что делать дальше** в кампании (акты 1–10):
 куда идти, кого убить, какой квест сдать, где взять точку телепортации. Шаги переключаются **сами**,
 когда ты заходишь в новую зону.
